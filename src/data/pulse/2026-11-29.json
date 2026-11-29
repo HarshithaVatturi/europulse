@@ -2,7 +2,7 @@
   "date": "2026-11-29",
   "editionNumber": 102,
   "isDemo": false,
-  "leadSummary": "Catch up with the most important stories from around Europe and beyond this November 29th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "leadSummary": "The center-right People's Party is out to dethrone Socialist Prime Minister Pedro Sánchez, but may well need to form a coalition with the far right.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Beach Boys frontman and co-founder Mike Love dies at 85",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Spain votes in election that could see far-right Vox enter government",
+          "text": "Spain election live: Mass turnout in pivotal vote with far right in sight of power",
           "industrySlug": "energy",
           "industryName": "Energy"
         },
         {
-          "text": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Crete hit by huge migrant influx as 1,000 people rescued off coast, hundreds more reach island",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on with drone attacks",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -32,19 +32,20 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Interview: AfD-Chef Chrupalla: „Ich habe mich mit CEOs von Dax‑Unternehmen getroffen“",
+          "text": "Berlin reckons US oil blockade is working in Iran",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Kommentar: Trump und seine Tech-Bros – die Stunde der Abrechnung naht",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Experten kritisieren vorzeitige Rente",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         },
         {
-          "text": "+++ Ukraine-Krieg +++: Selenskyj: Angriff auf Kriegsschiff in Libyen nicht abgesprochen",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Autobauer: Lieferzeit 14 bis 21 Monate: Der E-Auto-Boom überfordert deutsche Hersteller",
+          "industrySlug": "automotive",
+          "industryName": "Automotive",
+          "companySlug": "bmw"
         }
       ]
     },
@@ -54,19 +55,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "10% of Amsterdam residents are victims of domestic violence; 19% of sexual misconduct",
+          "text": "To run or not to run ? That is the question facing François Hollande",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Watchdog warns libido-enhancing products contain undeclared pharmaceuticals",
-          "industrySlug": "healthcare",
-          "industryName": "Healthcare"
+          "text": "Mostly dry weather, temperatures of 4-10°C forecast for Netherlands, with rain Wednesday",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "Employers limit charging for company lease cars as costs hit €12.60 per 100 km: survey",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Early goals and missed penalty see Feyenoord and Ajax draw 1-1 in De Kuip",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -76,17 +77,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italia-Vietnam, piano operativo per proteggere le indicazioni geografiche",
+          "text": "The unlikely hobby bringing young people back into nature",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Spopolamento, ecco come la fibra favorisce la «restanza» nei piccoli borghi",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Nissan importerà per la prima volta plug-in hybrid cinesi in Giappone",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Stengt for togtrafikk mellom Oslo S og Lillestrøm på Gardemobanen",
+          "text": "Ecodesign, le aziende dell’arredo si preparano alla nuova sfida",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,17 +99,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Beach Boys-sångaren Mike Love är död",
+          "text": "Mysteriet: Varför försvann julklassikerna från topplistan?",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Hur har syrisk-ortodoxa kyrkan fått miljontals anhängare i Indien?",
+          "text": "SVT-profilen Suzanne Axell död",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Snart blir bränslet dyrare – så mycket får du bunkra hemma",
+          "text": "Hammarbyarna pekar ut höjdpunkt i vändningen: ”Var allt eller inget”",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
