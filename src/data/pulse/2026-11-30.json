@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "editionNumber": 103,
   "isDemo": false,
-  "leadSummary": "Science is moving faster than rare disease policy. Patients are paying the price.",
+  "leadSummary": "Heavy snowfall disrupts road, rail and air transport across Bulgaria, leaving hundreds of communities without electricity and forcing flight cancellations.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Newcomer Lisnard surges into third place in new French election poll",
+          "text": "Video emerges of arrested French athletes waving flag on Chile's Atacama Giant hill",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Knitting cats and puppets bring Paris Christmas windows to life",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         },
         {
-          "text": "Estonia to shut border with Russia over alleged sabotage plot",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
+          "text": "Merz warns Ukraine not to widen war with strikes on Russian ships",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Gewinnbeteiligung: Dax-Konzerne stehen vor Dividenden-Rekord – aber nicht alle Aktionäre profitieren",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Neuwahl: Spanien rückt nach rechts: Das sind die fünf Lehren aus der Wahl in Spanien",
+          "text": "DW",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Twente overtake Ajax for second as PSV maintain Eredivisie lead",
+          "text": "A look back at Duterte’s ‘war on drugs’ as ICC trial begins",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Max Verstappen secures second in F1 championship despite difficult Qatar GP",
+          "text": "Dutch cyber council urges shift from awareness campaigns to stronger online protections",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Video: Two arrested after woman seriously injured in hit-and-run in central Tilburg",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "History teachers accuse officials of censoring 'gender' and origin from new curriculum",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -76,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Terremoto di magnitudo 7 nell'arcipelago delle Aleutine",
+          "text": "Chile arrests 14 French athletes over alleged damage to Atacama Giant geoglyph",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Usa, 'distrutta nave iraniana che stava posando mine nello stretto di Hormuz'",
+          "text": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Cuba, il musicista Silvio Rodríguez riceve l'Ordine José Martí a 80 anni",
+          "text": "Quincy Promes zegt 'foute keuzes' te hebben gemaakt en erkent betrokkenheid",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Kristersson wins another term as Swedish PM",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Skola i Gnarp i lågor: ”Kommer att få brinna ner”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lilla Aktuellt chattar om politik",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
