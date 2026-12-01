@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-01",
+  "editionNumber": 104,
+  "isDemo": false,
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 1st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "countryBriefs": [
+    {
+      "countrySlug": "france",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "items": [
+        {
+          "text": "North Korea's Kim Jong Un arrives in China for first state visit with Xi Jinping",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Live: Zelensky discusses 'concrete' security guarantees with top NATO commander",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Macron tells Trump 'not to interfere' in French presidential election",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "germany",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "items": [
+        {
+          "text": "Marktbericht: DAX dürfte sich langsam vorwärts mühen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Verteidigung: Schutz der Produktion – Firmen sollen selbst Drohnen abschießen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Cybersicherheit: Anthropic-KI entdeckt Schwachstelle in Internet-Verschlüsselung",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "netherlands",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "items": [
+        {
+          "text": "EU pushes back on proposed US curbs on chip sales to China",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors",
+          "companySlug": "asml"
+        },
+        {
+          "text": "Schiphol and KLM claim they are better prepared for winter weather than in January",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Netherlands leads Europe in digital payments as cash use continues to shrink",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "italy",
+      "countryIso2": "IT",
+      "countryName": "Italy",
+      "items": [
+        {
+          "text": "Dutch footballer Quincy Promes admits to stabbing his cousin, not cocaine trafficking",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "abb"
+        },
+        {
+          "text": "«Fondazione Fiera Milano, investimenti per 283 milioni»",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Scala, bilancio in pareggio per il 2027. Ortombina: «Più privati per assicurare il futuro»",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "sweden",
+      "countryIso2": "SE",
+      "countryName": "Sweden",
+      "items": [
+        {
+          "text": "From the Arctic to the Med, Europe’s center-left has collapsed",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Misstänkt mordförsök i Landskrona – man hittad skadad",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Mats Knutson: Här är vinnarna – och förlorarna",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    }
+  ],
+  "sideRail": {
+    "companiesToWatch": [
+      "asml",
+      "bmw",
+      "airbus",
+      "lvmh",
+      "abb"
+    ],
+    "industriesToWatch": [
+      {
+        "slug": "semiconductors",
+        "name": "Semiconductors",
+        "trend": "up",
+        "note": "High-NA EUV lithography scale-up in Eindhoven drives nanotech hiring."
+      },
+      {
+        "slug": "automotive",
+        "name": "Automotive",
+        "trend": "up",
+        "note": "High-voltage battery production ramp in Regensburg and gigafactory tooling."
+      },
+      {
+        "slug": "ai",
+        "name": "AI & Machine Learning",
+        "trend": "up",
+        "note": "EU AI Act conformity verification teams expanding across European tech hubs."
+      }
+    ],
+    "careerInsightOfDay": {
+      "title": "Cross-Border Engineering Mobilities Accelerate",
+      "content": "Bilateral industrial partnerships between Germany and France are creating joint graduate tracks requiring French and German bilingual competencies with EASA Part 21 and ISO 26262 compliance knowledge.",
+      "linkedRoleSlug": "robotics-automation-engineer",
+      "linkedRoleName": "Robotics Automation Engineer"
+    },
+    "startupFundingWatch": [
+      {
+        "startupSlug": "synthetica-robotics",
+        "name": "Synthetica Robotics",
+        "round": "Series B",
+        "amount": "€34M",
+        "industrySlug": "robotics",
+        "countryIso2": "DE"
+      },
+      {
+        "startupSlug": "voltgrid-nordic",
+        "name": "VoltGrid Nordic",
+        "round": "Series A",
+        "amount": "€18M",
+        "industrySlug": "energy",
+        "countryIso2": "SE"
+      },
+      {
+        "startupSlug": "neurocraft-labs",
+        "name": "NeuroCraft Labs",
+        "round": "Seed",
+        "amount": "€4.5M",
+        "industrySlug": "ai",
+        "countryIso2": "FR"
+      }
+    ]
+  }
+}
