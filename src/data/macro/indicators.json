@@ -3,23 +3,23 @@
     "iso2": "FR",
     "gdpGrowthRate": -0.2,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 8.5,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 21.9,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentRate": 8.3,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 21.5,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "DE": {
     "iso2": "DE",
     "gdpGrowthRate": 0.1,
     "gdpPeriod": "2026-Q3",
     "unemploymentRate": 4.1,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 7.5,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 7.6,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "NL": {
     "iso2": "NL",
@@ -30,29 +30,29 @@
     "youthUnemploymentRate": 9.2,
     "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "IT": {
     "iso2": "IT",
     "gdpGrowthRate": 0.1,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 6.3,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 19.9,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentRate": 6.5,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 21.8,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "ES": {
     "iso2": "ES",
     "gdpGrowthRate": 0.6,
     "gdpPeriod": "2026-Q3",
     "unemploymentRate": 10.3,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 22.8,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 23.3,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "SE": {
     "iso2": "SE",
@@ -63,18 +63,18 @@
     "youthUnemploymentRate": 23.6,
     "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "CH": {
     "iso2": "CH",
     "gdpGrowthRate": -0.1,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 5.1,
-    "unemploymentPeriod": "2026-06",
-    "youthUnemploymentRate": 9,
-    "youthUnemploymentPeriod": "2026-06",
+    "unemploymentRate": 5.6,
+    "unemploymentPeriod": "2026-09",
+    "youthUnemploymentRate": 11.5,
+    "youthUnemploymentPeriod": "2026-09",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "IE": {
     "iso2": "IE",
@@ -85,29 +85,29 @@
     "youthUnemploymentRate": 11.5,
     "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "BE": {
     "iso2": "BE",
     "gdpGrowthRate": 0.3,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 6,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 18,
+    "unemploymentRate": 6.6,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 21.1,
     "youthUnemploymentPeriod": "2026-09",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "DK": {
     "iso2": "DK",
     "gdpGrowthRate": 0.8,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 6.8,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 16.2,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentRate": 6.6,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 13.8,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "FI": {
     "iso2": "FI",
@@ -118,39 +118,39 @@
     "youthUnemploymentRate": 26,
     "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "AT": {
     "iso2": "AT",
     "gdpGrowthRate": 0.2,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 6.3,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 12.8,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentRate": 6.6,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 13.2,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "NO": {
     "iso2": "NO",
     "gdpGrowthRate": 0.7,
     "gdpPeriod": "2026-Q2",
-    "unemploymentRate": 5,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 16.7,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentRate": 4.6,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 13.9,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   },
   "PT": {
     "iso2": "PT",
     "gdpGrowthRate": 0.3,
     "gdpPeriod": "2026-Q3",
-    "unemploymentRate": 5.6,
-    "unemploymentPeriod": "2026-09",
-    "youthUnemploymentRate": 19.1,
-    "youthUnemploymentPeriod": "2026-09",
+    "unemploymentRate": 5.7,
+    "unemploymentPeriod": "2026-10",
+    "youthUnemploymentRate": 19.3,
+    "youthUnemploymentPeriod": "2026-10",
     "source": "Eurostat Official API (namq_10_gdp, une_rt_m)",
-    "lastUpdated": "2026-12-02"
+    "lastUpdated": "2026-12-03"
   }
 }
