@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "editionNumber": 107,
   "isDemo": false,
-  "leadSummary": "The center-right government will target growth as the prime minister seeks cooperation across political divides.",
+  "leadSummary": "Nidal Hasan is scheduled to be executed on Saturday at Fort Hood in Texas, the same military base where he carried out the 2009 mass shooting.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Meloni to host Le Pen as EU budget fight intensifies",
+          "text": "‘Ridiculous’: French tech titans lash out at Silicon Valley founder",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Daily News 04 / 12 / 2026",
+          "text": "Dropping ‘Air France’ from airline’s corporate name riles French right",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Russia: Diplomatic row over alleged Macron-Burnham transcript",
+          "text": "France and Italy push for mandatory country-of-origin labels on imports",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
+          "text": "AfD’s path to power in Saxony-Anhalt clears",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "DW",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "OECD warnt vor KI-Risiken für Weltwirtschaft",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Facharzttermin in sieben Tagen - was ist geplant?",
+          "text": "Crete: Protests as more and more refugees arrive from Libya",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,19 +54,20 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "KLM cancels 92 long-haul flights ahead of Christmas due to aircraft shortage",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors",
+          "companySlug": "asml"
         },
         {
-          "text": "Amsterdam must relax limit on B&B's, court rules",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "One-third of freelancers lack savings buffer or disability insurance, study finds",
+          "industrySlug": "finance-banking",
+          "industryName": "Finance & Banking"
         },
         {
-          "text": "Dry but cold weather expected for Sinterklaas and Hanukkah celebrations this weekend",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Dutch defense industry set to more than double in size by 2035, ING says",
+          "industrySlug": "aerospace",
+          "industryName": "Aerospace"
         }
       ]
     },
@@ -76,6 +77,11 @@
       "countryName": "Italy",
       "items": [
         {
+          "text": "France and Italy push for mandatory country-of-origin labels on imports",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Meloni to host Le Pen as EU budget fight intensifies",
           "industrySlug": "technology",
           "industryName": "Technology"
@@ -84,11 +90,6 @@
           "text": "Overwhelming majority of Europeans favour maintaining or increasing EU humanitarian aid",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Transports : le grand soir des mobilités du quotidien bute toujours sur le financement",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
         }
       ]
     },
@@ -103,12 +104,12 @@
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "Beslut från länsstyrelsen – kulturbyggnaderna i Kiruna får rivas",
+          "text": "France deports Swedish climate academic Andreas Malm over October 7 comments",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Tyst minut på säsongspremiär i Åre",
+          "text": "Statsvetaren: ”Tror Centern är väldigt nöjda”",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
