@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-04",
+  "editionNumber": 107,
+  "isDemo": false,
+  "leadSummary": "Presented by TikTok.",
+  "countryBriefs": [
+    {
+      "countrySlug": "france",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "items": [
+        {
+          "text": "Meloni to host Le Pen as EU budget fight intensifies",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Venezuela opposition figure González Urrutia returns home from exile",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Paraguay begins second round of refund payments after banking scandal",
+          "industrySlug": "finance-banking",
+          "industryName": "Finance & Banking"
+        }
+      ]
+    },
+    {
+      "countrySlug": "germany",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "items": [
+        {
+          "text": "Private Krankenversicherung: Gestiegene Leistungsausgaben – Mehr als jeder zweite Privatversicherte muss 2027 deutlich mehr zahlen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Weißes Haus: Trump signalisiert Grenzen für Unterstützung von Huang",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Börse: KI-Firma Anthropic rückt in Nasdaq 100 auf",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "netherlands",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "items": [
+        {
+          "text": "Amateur clubs RKAV Volendam and Purmersteijn reach Dutch Cup last 32",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Safety Board: cracks in collapsed Valkenburg tower went unrecognised as safety risk",
+          "industrySlug": "construction",
+          "industryName": "Construction"
+        },
+        {
+          "text": "Court overturns government ban on penalty payments for delayed asylum decisions",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "italy",
+      "countryIso2": "IT",
+      "countryName": "Italy",
+      "items": [
+        {
+          "text": "Meloni to host Le Pen as EU budget fight intensifies",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Il futuro del Made in Italy passa dalla conquista dei talenti",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Meccanica, Aero Service inaugura un nuovo impianto a Mesagne (Brindisi)",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
+        }
+      ]
+    },
+    {
+      "countrySlug": "sweden",
+      "countryIso2": "SE",
+      "countryName": "Sweden",
+      "items": [
+        {
+          "text": "Misstänkt anlagd brand i industrilokal i Mölndal",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Villa utanför Vara brann ner till grunden",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Bråda dagar på paketterminalen i Östersund – dubbla volymer i december",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    }
+  ],
+  "sideRail": {
+    "companiesToWatch": [
+      "asml",
+      "bmw",
+      "airbus",
+      "lvmh",
+      "abb"
+    ],
+    "industriesToWatch": [
+      {
+        "slug": "semiconductors",
+        "name": "Semiconductors",
+        "trend": "up",
+        "note": "High-NA EUV lithography scale-up in Eindhoven drives nanotech hiring."
+      },
+      {
+        "slug": "automotive",
+        "name": "Automotive",
+        "trend": "up",
+        "note": "High-voltage battery production ramp in Regensburg and gigafactory tooling."
+      },
+      {
+        "slug": "ai",
+        "name": "AI & Machine Learning",
+        "trend": "up",
+        "note": "EU AI Act conformity verification teams expanding across European tech hubs."
+      }
+    ],
+    "careerInsightOfDay": {
+      "title": "Cross-Border Engineering Mobilities Accelerate",
+      "content": "Bilateral industrial partnerships between Germany and France are creating joint graduate tracks requiring French and German bilingual competencies with EASA Part 21 and ISO 26262 compliance knowledge.",
+      "linkedRoleSlug": "robotics-automation-engineer",
+      "linkedRoleName": "Robotics Automation Engineer"
+    },
+    "startupFundingWatch": [
+      {
+        "startupSlug": "synthetica-robotics",
+        "name": "Synthetica Robotics",
+        "round": "Series B",
+        "amount": "€34M",
+        "industrySlug": "robotics",
+        "countryIso2": "DE"
+      },
+      {
+        "startupSlug": "voltgrid-nordic",
+        "name": "VoltGrid Nordic",
+        "round": "Series A",
+        "amount": "€18M",
+        "industrySlug": "energy",
+        "countryIso2": "SE"
+      },
+      {
+        "startupSlug": "neurocraft-labs",
+        "name": "NeuroCraft Labs",
+        "round": "Seed",
+        "amount": "€4.5M",
+        "industrySlug": "ai",
+        "countryIso2": "FR"
+      }
+    ]
+  }
+}
