@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "editionNumber": 108,
   "isDemo": false,
-  "leadSummary": "An den Friedensgesprächen sollen neben Kiew und Moskau auch die USA und Europa teilnehmen. Mit den US-Unterhändlern haben die Beteiligten bereits über Sicherheitsgarantien für die Ukraine beraten.",
+  "leadSummary": "Russian propaganda purporting to show the French and British leaders plotting to seize Kaliningrad was \"fake,\" MI6 chief Blaise Metreweli said in a speech in Qatar.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,7 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue de soutenir Jensen Huang",
+          "text": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "China tunnel fire kills 26 in world's deadliest such blaze in years",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "US army set for first execution since 1961 over 2009 Fort Hood killings",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -22,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Ukraine-Krieg: Nato, EU und Ukraine drängen Moskau auf einen Termin für Friedensgespräche",
+          "text": "Angst um die Ukraine und Deutschlands Führungsrolle. Mit Claudia Major",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Parteitag: Abstimmung bis 1.09 Uhr – Grüne kippen vier Punkte ihrer Parteireform",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Energie: Aliko Dangote: Afrikas reichster Mann will Europa noch mehr Kerosin verkaufen",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
-          "text": "Tech: Nvidia verschiebt Quartalsbericht wegen Untersuchung gegen Chef Huang",
+          "text": "Kryptowährung: Panik am Kryptomarkt – Bitcoin fällt zeitweise unter 42.000 Dollar",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -44,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "One-third of freelancers lack savings buffer or disability insurance, study finds",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
+          "text": "Names, birth dates stolen in hack of Dutch domestic violence hotline Veiling Thuis",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "Dutch defense industry set to more than double in size by 2035, ING says",
-          "industrySlug": "aerospace",
-          "industryName": "Aerospace"
+          "text": "Power restored in Amsterdam-West after second outage this week hits nearly 5,000 homes",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         },
         {
-          "text": "Share of mothers in bottom income group falls from 18% to 11% as children age: Study",
+          "text": "Groups urge government to reject green gas law that would raise household bills",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -66,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Former footballer Quincy Promes to learn fate in drug and assault cases on December 23",
+          "text": "China tunnel fire kills 26 in world's deadliest such blaze in years",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Trump firma l'ordine, Bernardino National Forest diventa la foresta John Wayne",
+          "text": "Natale, acquisti in calo ma dalle tredicesime 48,6 miliardi per i consumi",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Paraguay, al via seconda fase rimborsi per i risparmiatori coinvolti nel crac bancario",
+          "text": "Amazon Italia Logistica: accordi con i sindacati su premi, sicurezza, salute e tutele",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -88,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Rödgröna partierna nekar till samtal om budget med C",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Här parar sig vildsvinen – utanför Marcus bil i Bålsta",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
