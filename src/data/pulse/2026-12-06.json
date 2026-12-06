@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "editionNumber": 109,
   "isDemo": false,
-  "leadSummary": "PSV snatched a dramatic 2-1 victory away to AZ on Saturday evening, scoring the winning goal in the eighth minute of stoppage time after appearing to have thrown away their lead.",
+  "leadSummary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "France's Le Pen meets Meloni with eye on new European alliances",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,7 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD",
+          "text": "Mercedes rules out closing German factories after deal with unions",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Deep Read: Magdeburger Zeitenwende",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD im Falle von Siegmund-Wahl",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "PSV stun AZ with last-gasp winner after 91st-minute equaliser",
+          "text": "Third power outage in recent days resolved in Amsterdam",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "Netherlands to see milder weather starting Monday after gray weekend",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Intersolve gift cards remain unavailable after cyberattack, but customer funds safe",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Dutch Benefits Agency still uses flawed algorithm criticized over data risks",
+          "text": "Armed man and woman arrested after fire arm threat at The Hague gas station",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,9 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Allerta a Singapore per virus delle zecche in espansione in Asia",
+          "text": "France's Le Pen meets Meloni with eye on new European alliances",
           "industrySlug": "technology",
           "industryName": "Technology"
+        },
+        {
+          "text": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Sardegna, la parabola mineraria delle zone secondarie, tra il vissuto dei protagonisti e libri di memoria",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -68,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Surfare död efter hajattack i Australien",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Naturen som försvann: 1 000 fotbollsplaner har exploaterats i Västmanland",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
