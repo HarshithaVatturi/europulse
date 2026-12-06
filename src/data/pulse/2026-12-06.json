@@ -2,7 +2,7 @@
   "date": "2026-12-06",
   "editionNumber": 109,
   "isDemo": false,
-  "leadSummary": "Nafez Sabih is the fifth Hamas military wing chief to have been targeted since the Gaza war began in October 2023.",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 6th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+          "text": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "French minister weighs in on ‘Putin’s propaganda’ over Kaliningrad",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "France's Le Pen meets Meloni with eye on new European alliances",
+          "text": "Germany is desperately seeking its fighter jet of the future",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -37,14 +37,14 @@
           "industryName": "Technology"
         },
         {
-          "text": "Deep Read: Magdeburger Zeitenwende",
+          "text": "Germany is desperately seeking its fighter jet of the future",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Sachsen-Anhalt: CDU spekuliert über Koalitionsbruch durch SPD im Falle von Siegmund-Wahl",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Wo die Energiewende gerade in Fahrt kommt",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -54,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Third power outage in recent days resolved in Amsterdam",
-          "industrySlug": "energy",
-          "industryName": "Energy"
-        },
-        {
-          "text": "Netherlands to see milder weather starting Monday after gray weekend",
+          "text": "Dutch organisations warned of weaknesses in current data protection systems",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Armed man and woman arrested after fire arm threat at The Hague gas station",
+          "text": "Dutch MPs seek €40 million for households afraid to heat homes over energy bills",
           "industrySlug": "technology",
           "industryName": "Technology"
+        },
+        {
+          "text": "Dutch insurer ASR to cut about 1,000 jobs, invest €250 million in AI",
+          "industrySlug": "ai",
+          "industryName": "AI"
         }
       ]
     },
@@ -76,19 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
+          "text": "Giorgia Meloni and Marine Le Pen lock arms in Rome",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
           "text": "France's Le Pen meets Meloni with eye on new European alliances",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
+          "text": "France's Le Pen calls for reform of 'technocratic' EU after meeting Meloni in Rome",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Sardegna, la parabola mineraria delle zone secondarie, tra il vissuto dei protagonisti e libri di memoria",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -98,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
+          "text": "Därför har det varit förvirrat om budgeten",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Man ska ha tagit sig in hos Ebba Busch (KD) – greps",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Domstolen: Svensken stal nära 40 miljoner från kyrka i New York",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Surfare död efter hajattack i Australien",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Naturen som försvann: 1 000 fotbollsplaner har exploaterats i Västmanland",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
