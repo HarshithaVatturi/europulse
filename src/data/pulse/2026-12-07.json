@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "editionNumber": 110,
   "isDemo": false,
-  "leadSummary": "Feyenoord’s disastrous run of form took a turn for the worse on Saturday, falling to defeat against bottom-of-the-table Willem II, while Heerenveen picked up a win in the Friesland derby against...",
+  "leadSummary": "At least three people have died and several others are missing after torrential rains battered Ecuador's Pacific coast. Hundreds of homes have been damaged, with the town of San Vicente...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Toulouse mayor will snub US Ambassador Kushner during visit",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "French billionaire Vincent Bolloré on trial over alleged corruption in Togo and Guinea",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Mideast live: Israel’s Eisenkot seeks to consolidate coalition after announcing minority govt",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "German president Steinmeier visits Holocaust memorial, warns Jews face growing threats",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Inside the German far right’s plan to take real power and humiliate Merz",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Feyenoord lose to bottom club Willem II as Twente also suffer defeat",
+          "text": "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Police offer 20,000-euro reward in killing of Turkish man, 45, found in burning van",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Oranje could meet Slovenia or Northern Ireland in Euro 2028 qualifiers",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Dutch organisations warned of weaknesses in current data protection systems",
+          "text": "Event promoter oversold tickets at multiple festivals, raising crowd safety concerns",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,7 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "'Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+          "text": "This WEEK: Diplomats seek EU-budget and Russia-sanctions deals, as far-right leaders flex power in Rome and Magdeburg",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "HDE-Konsumbarometer: Kein Schub für das Weihnachtsgeschäft",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dal piombo all’uranio: alla ricerca delle materie prime critiche tra miniere dismesse e nuovo giacimenti",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -68,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Åklagare bekräftar att hemfridsbrottet rör Busch",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Tonåring begärs häktad för kryptorånet i Tenhult",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Nu inleds rättegången för mordet i Rönninge – SVT är på plats",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
