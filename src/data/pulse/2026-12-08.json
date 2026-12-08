@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "editionNumber": 111,
   "isDemo": false,
-  "leadSummary": "European industrial momentum pivots on sovereign technological sovereignty, cross-border energy grids, and talent recruitment.",
+  "leadSummary": "Ulrich Siegmund could still win the Saxony-Anhalt premiership in further rounds of voting.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "David Lisnard’s week of truth as he crashes French election race",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "FIREPOWER: UK unveils Defence Jobs Plan",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "The far-right niece, Marine Le Pen and Giorgia Meloni",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Germany’s far right fails to win state government vote on first ballot",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Germany: Hundreds rally against prospect of first AfD-led state government",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Listen: Is the Franco-German deal on “Made in Europe” and cars dead?",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         }
       ]
     },
@@ -34,9 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Nearly half of classical musicians consider quitting amid low pay, survey finds",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dutch tech companies struggling with more competition from China",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -46,9 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Frescobaldi: chi difende le nuove viti teme di perdere valore patrimoniale del vigneto",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Vino: crisi da eccesso di produzione, ma si decide di piantare nuovi vigneti",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Banca Prealpi SanBiagio per le imprese agricole: plafond da 15 milioni",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -58,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Tejpade fast 14-åring vid träd – fyra ungdomar åtalas",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Riksrevisionen kritiserar staten för bristande stöd för ex-kriminella",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Tidigare idrottsledare åtalas för omfattande sexbrott mot barn",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
