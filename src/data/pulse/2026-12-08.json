@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "editionNumber": 111,
   "isDemo": false,
-  "leadSummary": "Ulrich Siegmund could still win the Saxony-Anhalt premiership in further rounds of voting.",
+  "leadSummary": "Centrist groups make a new EU-wide digital tax a red line for the approval of long-term budget",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "David Lisnard’s week of truth as he crashes French election race",
+          "text": "All eyes on Le Pen as French government triggers budget ultimatum in parliament",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "FIREPOWER: UK unveils Defence Jobs Plan",
+          "text": "EU countries split over longer protection for biotech drugs",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
+        },
+        {
+          "text": "France plans more nuclear plants after EU state aid deal",
           "industrySlug": "energy",
           "industryName": "Energy"
-        },
-        {
-          "text": "The far-right niece, Marine Le Pen and Giorgia Meloni",
-          "industrySlug": "technology",
-          "industryName": "Technology"
         }
       ]
     },
@@ -32,7 +32,7 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany’s far right fails to win state government vote on first ballot",
+          "text": "Moment AfD's Siegmund is elected and sworn in as German state premier",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
@@ -42,9 +42,9 @@
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "Listen: Is the Franco-German deal on “Made in Europe” and cars dead?",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Vučić aide on Brussels farewell tour",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -54,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Nearly half of classical musicians consider quitting amid low pay, survey finds",
+          "text": "Prosecutors suspect man of raping and killing woman in Venlo",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Feyenoord suffer 10th straight game without a win in defeat to Viking",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Dutch tech companies struggling with more competition from China",
+          "text": "Gift cards from major Dutch retailers unusable until the weekend after cyber incident",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Hydrogen pipeline fire extinguished on Maasvlakte after more than 30 hours",
-          "industrySlug": "energy",
-          "industryName": "Energy"
         }
       ]
     },
@@ -76,19 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Frescobaldi: chi difende le nuove viti teme di perdere valore patrimoniale del vigneto",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "EU countries split over longer protection for biotech drugs",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
         },
         {
-          "text": "Vino: crisi da eccesso di produzione, ma si decide di piantare nuovi vigneti",
+          "text": "BUDGET BRIEF: Gifts for Italy",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Banca Prealpi SanBiagio per le imprese agricole: plafond da 15 milioni",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Geschokte reacties in Duitsland met extreemrechts aan de macht in Saksen-Anhalt",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         }
       ]
     },
@@ -98,19 +98,20 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Tejpade fast 14-åring vid träd – fyra ungdomar åtalas",
+          "text": "Timmerbil och skåpbil i krock i Fredrika",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Riksrevisionen kritiserar staten för bristande stöd för ex-kriminella",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Nya slussbron öppnades för bilar – och stängdes igen",
+          "industrySlug": "ai",
+          "industryName": "AI"
         },
         {
-          "text": "Tidigare idrottsledare åtalas för omfattande sexbrott mot barn",
+          "text": "Politiker i sex regioner kräver åtgärder mot skenande elpriser",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     }
