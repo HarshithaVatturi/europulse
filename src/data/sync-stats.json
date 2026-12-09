@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-08",
-  "dailySyncCount": 6,
+  "date": "2026-12-09",
+  "dailySyncCount": 2,
   "totalExpectedCycles": 48,
   "pipelineIntervalMinutes": 30,
-  "lastSyncIso": "2026-12-08T22:01:07.403Z",
-  "lastSyncParis": "08 Dec 2026, 23:01 CET",
-  "todayNewsCount": 751,
-  "todayJobsCount": 688,
+  "lastSyncIso": "2026-12-09T06:37:48.217Z",
+  "lastSyncParis": "09 Dec 2026, 07:37 CET",
+  "todayNewsCount": 162,
+  "todayJobsCount": 177,
   "status": "Operational"
 }

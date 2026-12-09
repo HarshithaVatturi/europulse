@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-09",
+  "editionNumber": 112,
+  "isDemo": false,
+  "leadSummary": "Ten of Europe’s leading CEOs argue in a joint op-ed for Euronews that efficiency, electrification, clean energy and carbon pricing can deliver competitiveness and affordability. Together, the CEOs...",
+  "countryBriefs": [
+    {
+      "countrySlug": "france",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "items": [
+        {
+          "text": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Les titres-restaurant continueront de pouvoir être utilisés pour faire ses courses, en maintenant un avantage aux restaurants",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "germany",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "items": [
+        {
+          "text": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Vodafone-Internet-Kunden haben Chance auf Rückzahlungen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Warenhäuser: Galeria-Investoren spekulieren auf Standorte im Sonderangebot",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "netherlands",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "items": [
+        {
+          "text": "Police detain YouTubers after Killer Clown prank video nearly turns violent",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Groningen hospital tests AI device that can spare breast cancer patients second surgery",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Prosecutors suspect man of raping and killing woman in Venlo",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        }
+      ]
+    },
+    {
+      "countrySlug": "italy",
+      "countryIso2": "IT",
+      "countryName": "Italy",
+      "items": [
+        {
+          "text": "Mosca, 'lanciato massiccio attacco nelle regioni di Kiev e Zaporizhzhia'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Cnbc, 'assistente Trump ha scritto al board della Fed per chiedere taglio tassi'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Tokyo sfida Mosca, missili nell'Hokkaido per la difesa",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "sweden",
+      "countryIso2": "SE",
+      "countryName": "Sweden",
+      "items": [
+        {
+          "text": "INTERVIEW: Stockholm’s mayor on plans for a zero-emission zone",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lantbrukaren Johan går mot strömmen – satsar i Norrland",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "JVM-spelaren Ola Palme rasade tio kilo – visste inte varför",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    }
+  ],
+  "sideRail": {
+    "companiesToWatch": [
+      "asml",
+      "bmw",
+      "airbus",
+      "lvmh",
+      "abb"
+    ],
+    "industriesToWatch": [
+      {
+        "slug": "semiconductors",
+        "name": "Semiconductors",
+        "trend": "up",
+        "note": "High-NA EUV lithography scale-up in Eindhoven drives nanotech hiring."
+      },
+      {
+        "slug": "automotive",
+        "name": "Automotive",
+        "trend": "up",
+        "note": "High-voltage battery production ramp in Regensburg and gigafactory tooling."
+      },
+      {
+        "slug": "ai",
+        "name": "AI & Machine Learning",
+        "trend": "up",
+        "note": "EU AI Act conformity verification teams expanding across European tech hubs."
+      }
+    ],
+    "careerInsightOfDay": {
+      "title": "Cross-Border Engineering Mobilities Accelerate",
+      "content": "Bilateral industrial partnerships between Germany and France are creating joint graduate tracks requiring French and German bilingual competencies with EASA Part 21 and ISO 26262 compliance knowledge.",
+      "linkedRoleSlug": "robotics-automation-engineer",
+      "linkedRoleName": "Robotics Automation Engineer"
+    },
+    "startupFundingWatch": [
+      {
+        "startupSlug": "synthetica-robotics",
+        "name": "Synthetica Robotics",
+        "round": "Series B",
+        "amount": "€34M",
+        "industrySlug": "robotics",
+        "countryIso2": "DE"
+      },
+      {
+        "startupSlug": "voltgrid-nordic",
+        "name": "VoltGrid Nordic",
+        "round": "Series A",
+        "amount": "€18M",
+        "industrySlug": "energy",
+        "countryIso2": "SE"
+      },
+      {
+        "startupSlug": "neurocraft-labs",
+        "name": "NeuroCraft Labs",
+        "round": "Seed",
+        "amount": "€4.5M",
+        "industrySlug": "ai",
+        "countryIso2": "FR"
+      }
+    ]
+  }
+}
