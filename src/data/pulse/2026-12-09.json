@@ -2,7 +2,7 @@
   "date": "2026-12-09",
   "editionNumber": 112,
   "isDemo": false,
-  "leadSummary": "Ten of Europe’s leading CEOs argue in a joint op-ed for Euronews that efficiency, electrification, clean energy and carbon pricing can deliver competitiveness and affordability. Together, the CEOs...",
+  "leadSummary": "British prosecutors have brought four additional charges against controversial social media influencer Andrew Tate over alleged sexual offences involving a 15-year-old girl, the Crown Prosecution...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Afghanistan launches strikes on Pakistan as conflict intensifies",
+          "text": "France: Major fire ravages swimming complex on the outskirts of Paris",
           "industrySlug": "robotics",
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "Les titres-restaurant continueront de pouvoir être utilisés pour faire ses courses, en maintenant un avantage aux restaurants",
+          "text": "David Lisnard, le premier crash-test",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
+        },
+        {
+          "text": "Trust is the product: Safe shopping starts before the click",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
+          "text": "Merz denies his conservatives helped elect far-right leader in Saxony-Anhalt",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Vodafone-Internet-Kunden haben Chance auf Rückzahlungen",
+          "text": "Trust is the product: Safe shopping starts before the click",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Warenhäuser: Galeria-Investoren spekulieren auf Standorte im Sonderangebot",
+          "text": "Germany’s armed forces to expand by 150 units by 2029",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,19 +54,20 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Police detain YouTubers after Killer Clown prank video nearly turns violent",
+          "text": "Spotify to cut 400 jobs and plans to close Dutch office",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "spotify"
+        },
+        {
+          "text": "Dutch watchdog accepts bol's plans to improve protections for shoppers and sellers",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Groningen hospital tests AI device that can spare breast cancer patients second surgery",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Prosecutors suspect man of raping and killing woman in Venlo",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Arson a possible cause of hydrogen pipeline fire that halted Rotterdam port traffic",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -76,17 +77,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Mosca, 'lanciato massiccio attacco nelle regioni di Kiev e Zaporizhzhia'",
+          "text": "Trust is the product: Safe shopping starts before the click",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Cnbc, 'assistente Trump ha scritto al board della Fed per chiedere taglio tassi'",
+          "text": "EU fails to agree on imports of Brazilian chicken",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Tokyo sfida Mosca, missili nell'Hokkaido per la difesa",
+          "text": "Teatro alla Scala, Esselunga entra nel cda",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,17 +99,17 @@
       "countryName": "Sweden",
       "items": [
         {
+          "text": "VOLTAGE: New subsidies open path to ETS deal",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
+        },
+        {
           "text": "INTERVIEW: Stockholm’s mayor on plans for a zero-emission zone",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Lantbrukaren Johan går mot strömmen – satsar i Norrland",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "JVM-spelaren Ola Palme rasade tio kilo – visste inte varför",
+          "text": "Thousands of academics urge France to lift entry ban on Swedish climate scholar Andreas Malm",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
