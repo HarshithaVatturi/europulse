@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-10",
+  "editionNumber": 113,
+  "isDemo": false,
+  "leadSummary": "King Willem-Alexander and Queen Máxima have travelled to Qatar on the first Dutch state visit to the Middle East in 14 years. Speaking at Lusail Palace, the king said the two countries could form a...",
+  "countryBriefs": [
+    {
+      "countrySlug": "france",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "items": [
+        {
+          "text": "Arthur Mensch",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "France’s presidential race comes to Christmas dinner",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Macron to give 'strategic address' marking anniversary of French military academy",
+          "industrySlug": "ai",
+          "industryName": "AI"
+        }
+      ]
+    },
+    {
+      "countrySlug": "germany",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "items": [
+        {
+          "text": "FIREPOWER: Military Schengen gets the green light",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "A lifeline for Ukraine",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "DW",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "netherlands",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "items": [
+        {
+          "text": "Qatar and the Netherlands sign defence, mediation and food security agreements during royal state visit",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lard Friese over de verhuizing van Aegon: ‘Het is prettig zakendoen in de VS’",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Live: Slechts vier hoofdfondsen op winst, AEX laat 0,6% liggen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "italy",
+      "countryIso2": "IT",
+      "countryName": "Italy",
+      "items": [
+        {
+          "text": "Frank Elderson: Interview with Milano Finanza",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Beleggingstip: koop geen huis",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Roma, per il Cinema America obiettivo 10 milioni per riaprire",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "sweden",
+      "countryIso2": "SE",
+      "countryName": "Sweden",
+      "items": [
+        {
+          "text": "Två pojkar åtalas för förskolebrand i Gnesta",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "SD-toppen Mikael Strandman kritiseras för kvinnokommentarer",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lastbilar har kolliderat på E4 vid Skillingaryd – vägen stängdes av",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    }
+  ],
+  "sideRail": {
+    "companiesToWatch": [
+      "asml",
+      "bmw",
+      "airbus",
+      "lvmh",
+      "abb"
+    ],
+    "industriesToWatch": [
+      {
+        "slug": "semiconductors",
+        "name": "Semiconductors",
+        "trend": "up",
+        "note": "High-NA EUV lithography scale-up in Eindhoven drives nanotech hiring."
+      },
+      {
+        "slug": "automotive",
+        "name": "Automotive",
+        "trend": "up",
+        "note": "High-voltage battery production ramp in Regensburg and gigafactory tooling."
+      },
+      {
+        "slug": "ai",
+        "name": "AI & Machine Learning",
+        "trend": "up",
+        "note": "EU AI Act conformity verification teams expanding across European tech hubs."
+      }
+    ],
+    "careerInsightOfDay": {
+      "title": "Cross-Border Engineering Mobilities Accelerate",
+      "content": "Bilateral industrial partnerships between Germany and France are creating joint graduate tracks requiring French and German bilingual competencies with EASA Part 21 and ISO 26262 compliance knowledge.",
+      "linkedRoleSlug": "robotics-automation-engineer",
+      "linkedRoleName": "Robotics Automation Engineer"
+    },
+    "startupFundingWatch": [
+      {
+        "startupSlug": "synthetica-robotics",
+        "name": "Synthetica Robotics",
+        "round": "Series B",
+        "amount": "€34M",
+        "industrySlug": "robotics",
+        "countryIso2": "DE"
+      },
+      {
+        "startupSlug": "voltgrid-nordic",
+        "name": "VoltGrid Nordic",
+        "round": "Series A",
+        "amount": "€18M",
+        "industrySlug": "energy",
+        "countryIso2": "SE"
+      },
+      {
+        "startupSlug": "neurocraft-labs",
+        "name": "NeuroCraft Labs",
+        "round": "Seed",
+        "amount": "€4.5M",
+        "industrySlug": "ai",
+        "countryIso2": "FR"
+      }
+    ]
+  }
+}
