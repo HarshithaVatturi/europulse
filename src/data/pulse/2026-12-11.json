@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "editionNumber": 114,
   "isDemo": false,
-  "leadSummary": "The clock is ticking faster. Decisions made by Member States today will shape how quickly innovation reaches patients for years to come.",
+  "leadSummary": "Authorities have yet to confirm the number or condition of the victims, while it remains unclear whether the suspected gunman has been taken into custody.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France spearheads 15-year veto ban for Montenegro",
+          "text": "French Navy seizes more than seven tonnes of cocaine in Atlantic interception",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Fusion TF1-M6 : pourquoi les deux groupes audiovisuels y croient de nouveau",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Barrot presses China on EU trade deficit during Beijing visit",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "A la barre du tribunal correctionnel, Vincent Bolloré nie en bloc les accusations de « corruption »",
+          "text": "France sounds alarm over imported recycled plastics",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,19 +32,20 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Deutschland: „Merz würde auf Parteitag keine 50 Prozent mehr bekommen\" – wie Kanzler und Koalition sich retten wollen",
+          "text": "Germany’s Merz and far-right state premier clash over Ukraine",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Bildungspolitik: Bismarck statt Sexualaufklärung: Dreht die AfD Sachsen-Anhalts Bildung auf rechts?",
+          "text": "Ursula von der Leyen rules out third term as EU chief",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Geldanlage: Dreimal besser als der Dax: Darum könnte der österreichische ATX seine Rally fortsetzen",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Statt Automontage: VW will Chips in Dresden entwickeln",
+          "industrySlug": "automotive",
+          "industryName": "Automotive",
+          "companySlug": "volkswagen"
         }
       ]
     },
@@ -54,17 +55,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "FC Twente suffer second straight European defeat with 1-0 loss to AGF Aarhus",
+          "text": "PSV keep faith with pregnant defender Melanie Bross in two-year extension",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Roermond to host Pink Saturday, national LGBTQIA+ pride event, again after 50 years",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ajax suffer 2-0 defeat to Sint-Truiden after disappointing European display",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "NEC extend Europa League winning streak to four with dramatic late victory in Armenia",
+          "text": "Netherlands drawn against Japan, Mexico and Algeria at Women's World Cup",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -76,17 +77,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Meloni’s rise as global right-wing power broker comes at a price",
-          "industrySlug": "energy",
-          "industryName": "Energy"
-        },
-        {
-          "text": "Media, in Giappone spese difesa verso il 3% del Pil entro il 2031",
+          "text": "Editors’ Choice: False Merkel Syndrome (and other disorders)",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'",
+          "text": "Libya is ‘red line’ Meloni warns Zelensky as Italy leads EU’s bid for influence in north Africa",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "French elections 'a sort of Armageddon' for the EU: Italy's former PM Enrico Letta",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,9 +99,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Sweden weighs selective price increases for innovative drugs [Partner Content]",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Foreign minister Busch critical of Swedish intelligence service response to trespassing incident",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Hundreds of Swedes given reprieve from electricity bills",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
