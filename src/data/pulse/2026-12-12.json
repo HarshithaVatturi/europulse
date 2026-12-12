@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-12",
+  "editionNumber": 115,
+  "isDemo": false,
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 12th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "countryBriefs": [
+    {
+      "countrySlug": "france",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "items": [
+        {
+          "text": "Le Pen doesn’t want to speak English. Will she have a choice?",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "ECONOMY BRIEF: Will ‘Made in Europe’ be made in China?",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
+        },
+        {
+          "text": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "germany",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "items": [
+        {
+          "text": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Retouren werden zu \"Mystery Boxes\"",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
+        }
+      ]
+    },
+    {
+      "countrySlug": "netherlands",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "items": [
+        {
+          "text": "Showers cross the country on Saturday as milder weather expected Sunday, highs of 8-10°C",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Police arrest 28-year-old at Schiphol in killing of Chinese-born Uyghur man in Oss",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Over 600 confidential documents on key Dutch water infrastructure available online",
+          "industrySlug": "construction",
+          "industryName": "Construction"
+        }
+      ]
+    },
+    {
+      "countrySlug": "italy",
+      "countryIso2": "IT",
+      "countryName": "Italy",
+      "items": [
+        {
+          "text": "ECONOMY BRIEF: Will ‘Made in Europe’ be made in China?",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
+        },
+        {
+          "text": "Terminal container, ricavi in salita ma operatori indipendenti in calo",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "«Così è nato il primo Villaggio di Natale italiano»",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "sweden",
+      "countryIso2": "SE",
+      "countryName": "Sweden",
+      "items": [
+        {
+          "text": "Linn Svahn bryr sig inte om siffror – men vill slå Gunde Svan",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Man våldtog och låste in kvinna i Skellefteå – döms till fängelse",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Svenskt Näringslivs vd vill ha elstöd för företag",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "abb"
+        }
+      ]
+    }
+  ],
+  "sideRail": {
+    "companiesToWatch": [
+      "asml",
+      "bmw",
+      "airbus",
+      "lvmh",
+      "abb"
+    ],
+    "industriesToWatch": [
+      {
+        "slug": "semiconductors",
+        "name": "Semiconductors",
+        "trend": "up",
+        "note": "High-NA EUV lithography scale-up in Eindhoven drives nanotech hiring."
+      },
+      {
+        "slug": "automotive",
+        "name": "Automotive",
+        "trend": "up",
+        "note": "High-voltage battery production ramp in Regensburg and gigafactory tooling."
+      },
+      {
+        "slug": "ai",
+        "name": "AI & Machine Learning",
+        "trend": "up",
+        "note": "EU AI Act conformity verification teams expanding across European tech hubs."
+      }
+    ],
+    "careerInsightOfDay": {
+      "title": "Cross-Border Engineering Mobilities Accelerate",
+      "content": "Bilateral industrial partnerships between Germany and France are creating joint graduate tracks requiring French and German bilingual competencies with EASA Part 21 and ISO 26262 compliance knowledge.",
+      "linkedRoleSlug": "robotics-automation-engineer",
+      "linkedRoleName": "Robotics Automation Engineer"
+    },
+    "startupFundingWatch": [
+      {
+        "startupSlug": "synthetica-robotics",
+        "name": "Synthetica Robotics",
+        "round": "Series B",
+        "amount": "€34M",
+        "industrySlug": "robotics",
+        "countryIso2": "DE"
+      },
+      {
+        "startupSlug": "voltgrid-nordic",
+        "name": "VoltGrid Nordic",
+        "round": "Series A",
+        "amount": "€18M",
+        "industrySlug": "energy",
+        "countryIso2": "SE"
+      },
+      {
+        "startupSlug": "neurocraft-labs",
+        "name": "NeuroCraft Labs",
+        "round": "Seed",
+        "amount": "€4.5M",
+        "industrySlug": "ai",
+        "countryIso2": "FR"
+      }
+    ]
+  }
+}
