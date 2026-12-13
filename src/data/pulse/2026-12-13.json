@@ -2,7 +2,7 @@
   "date": "2026-12-13",
   "editionNumber": 116,
   "isDemo": false,
-  "leadSummary": "Dans la banlieue de Hanoï, des complexes urbains modernes construits par la branche immobilière du Vingroup, le plus gros conglomérat privé du pays, ont été conçus pour attirer les familles aisées...",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 13th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Au Vietnam, bienvenue à « VinCity », la ville où tout est construit et contrôlé par Vingroup : immeubles, écoles, hôpital, université, voitures…",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Paris: Musée d'Orsay celebrates 40th anniversary with an 80s disco party",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Le Pen pushes for further delay to EU budget talks",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,7 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Protesten in Duitsland tegen AfD, demonstranten willen onderzoek verbod partij",
+          "text": "Security Sunday: AfD an der Macht – ein Risiko für Deutschlands Sicherheit? Mit Peter Neumann",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Ukrainian steel town in dire straits as Russia's war grinds on",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
+        },
+        {
+          "text": "Dutch police find no signs of sabotage on German rail link",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "3 more arrested in attacks on barbershops in Vlaardingen involving explosions, shooting",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Amsterdam orders new review of €850 million bridge plan across IJ",
+          "text": "Shortages in specialized pediatric care leave Dutch facilities struggling to meet demand",
           "industrySlug": "robotics",
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "Fan-designed LEGO set featuring Amsterdam canal houses expected in March",
+          "text": "Police seek witnesses after 26-year-old cyclist dies on Amsterdam's Vijzelgracht",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Nearly 7 in 10 Dutch women employed as gender gap narrows",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,19 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Fan-designed LEGO set featuring Amsterdam canal houses expected in March",
+          "text": "Ukraine weapons row shatters Italy’s anti-Meloni alliance",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Trump, 'Zelensky deve trovare un accordo, Putin più propenso'",
+          "text": "Egnazia ospitalità italiana, tour in 5 tappe alla ricerca di 100 talenti",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Giappone, in arrivo nel 2028 una tassa sulle auto elettriche",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Catturata viva dopo otto giorni di fuga la tigre scappata dallo zoo di Chennai",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -78,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "NYT: Serbisk krigsmateriel har sålts vidare till Ukraina",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
+        },
+        {
+          "text": "Kraftig villabrand utanför Vetlanda",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Tre katter döda efter brand i Eslöv",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
