@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-15",
+  "editionNumber": 118,
+  "isDemo": false,
+  "leadSummary": "The mountainous rural region frequently experiences earthquakes. The last major tremor to hit struck in December 2023 and killed 150 people.",
+  "countryBriefs": [
+    {
+      "countrySlug": "france",
+      "countryIso2": "FR",
+      "countryName": "France",
+      "items": [
+        {
+          "text": "Lisnard’s French election surge swamps his tiny campaign team",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "European leaders confront Putin over Ukraine war at G20 summit",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "germany",
+      "countryIso2": "DE",
+      "countryName": "Germany",
+      "items": [
+        {
+          "text": "Germany opens public debate on EU-wide PFAS ban",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Anleihen: Banken erwarten Rekord bei neuen Unternehmensanleihen",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        }
+      ]
+    },
+    {
+      "countrySlug": "netherlands",
+      "countryIso2": "NL",
+      "countryName": "Netherlands",
+      "items": [
+        {
+          "text": "Netherlands’ thickest oak tree topples in Laren after 450 years",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dutch police to get new Tasers with longer range, more precise aim in 2028",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Taxi driver convicted in hit-and-run that injured two Rotterdam fatbike users",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "italy",
+      "countryIso2": "IT",
+      "countryName": "Italy",
+      "items": [
+        {
+          "text": "New euro banknotes unveiled featuring birds, European buildings; 10 million votes",
+          "industrySlug": "finance-banking",
+          "industryName": "Finance & Banking"
+        },
+        {
+          "text": "Crociere, il 2026 è stato l’anno più caro di sempre",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Barbera diversifica e investe 20 milioni nella filiera dell’olio",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    },
+    {
+      "countrySlug": "sweden",
+      "countryIso2": "SE",
+      "countryName": "Sweden",
+      "items": [
+        {
+          "text": "SVT/Verian: Ny skräcksiffra för Centerpartiet",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Vilhelm, 10, fick åka 13 mil för att dra ut tänder – tandläkare i Tärnaby saknas",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Avslöjar: Svensk bakom miljardcasinot Rainbet",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        }
+      ]
+    }
+  ],
+  "sideRail": {
+    "companiesToWatch": [
+      "asml",
+      "bmw",
+      "airbus",
+      "lvmh",
+      "abb"
+    ],
+    "industriesToWatch": [
+      {
+        "slug": "semiconductors",
+        "name": "Semiconductors",
+        "trend": "up",
+        "note": "High-NA EUV lithography scale-up in Eindhoven drives nanotech hiring."
+      },
+      {
+        "slug": "automotive",
+        "name": "Automotive",
+        "trend": "up",
+        "note": "High-voltage battery production ramp in Regensburg and gigafactory tooling."
+      },
+      {
+        "slug": "ai",
+        "name": "AI & Machine Learning",
+        "trend": "up",
+        "note": "EU AI Act conformity verification teams expanding across European tech hubs."
+      }
+    ],
+    "careerInsightOfDay": {
+      "title": "Cross-Border Engineering Mobilities Accelerate",
+      "content": "Bilateral industrial partnerships between Germany and France are creating joint graduate tracks requiring French and German bilingual competencies with EASA Part 21 and ISO 26262 compliance knowledge.",
+      "linkedRoleSlug": "robotics-automation-engineer",
+      "linkedRoleName": "Robotics Automation Engineer"
+    },
+    "startupFundingWatch": [
+      {
+        "startupSlug": "synthetica-robotics",
+        "name": "Synthetica Robotics",
+        "round": "Series B",
+        "amount": "€34M",
+        "industrySlug": "robotics",
+        "countryIso2": "DE"
+      },
+      {
+        "startupSlug": "voltgrid-nordic",
+        "name": "VoltGrid Nordic",
+        "round": "Series A",
+        "amount": "€18M",
+        "industrySlug": "energy",
+        "countryIso2": "SE"
+      },
+      {
+        "startupSlug": "neurocraft-labs",
+        "name": "NeuroCraft Labs",
+        "round": "Seed",
+        "amount": "€4.5M",
+        "industrySlug": "ai",
+        "countryIso2": "FR"
+      }
+    ]
+  }
+}
