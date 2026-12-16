@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "editionNumber": 119,
   "isDemo": false,
-  "leadSummary": "European leaders signed up to a statement that Vladimir Putin could accept, which referred to the war only indirectly through its impact on Black Sea trade.",
+  "leadSummary": "Students at Alzahra University in Tehran protested on Tuesday against an order to leave their halls, the latest in a wave of campus demonstrations. Officials cited an energy shortage and influenza....",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-          "industrySlug": "ai",
-          "industryName": "AI"
+          "text": "New euro banknotes trigger French culture war",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "France, Italy resist EU call to limit Russian tourists",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "France’s free marketeers seek revenge with Lisnard",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "DW",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Kommentar: Manuela Schwesig droht der Schulz-Zug",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Dutch government sets aside €10 million to help households in hidden energy poverty",
+          "text": "Young minimum-wage workers to see net pay rise by up to 26 percent",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Dutch Senate approves 2027 tax plan and revised Box 3 asset tax",
+          "text": "Dutch court convicts three German men for assault that killed 23-year-old",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Netherlands joins €2.5 billion European order for Patriot missiles",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "NS sees more overcrowded trains as passenger numbers rise 2.7 percent",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -56,20 +76,20 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Fibercop, nuovo sito e AI che guida gli utenti nella scelta della fibra",
+          "text": "Italy: Rome opens spectacular ice rink overlooking the Colosseum",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "France, Italy resist EU call to limit Russian tourists",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Intesa tra Leonardo e Regione Liguria su sviluppo di Ai e cibersicurezza",
           "industrySlug": "technology",
           "industryName": "Technology",
-          "companySlug": "abb"
-        },
-        {
-          "text": "Lula vede Xi al G20 e punta ad ampliare l'alleanza Brasile-Cina",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Tsmc costruirà in Texas un maxi impianto per i microchip da 22,6 miliardi",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "companySlug": "leonardo"
         }
       ]
     },
@@ -79,9 +99,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "TV4 Nyheterna klandras för bild på norska kungaparet",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Hyresvärd i Halmstad åtalas för att ha stulit el från sin hyresgäst",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lärare satte tejp över barns munnar – döms i hovrätten",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
