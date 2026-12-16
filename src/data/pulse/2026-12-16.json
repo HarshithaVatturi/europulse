@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "editionNumber": 119,
   "isDemo": false,
-  "leadSummary": "Students at Alzahra University in Tehran protested on Tuesday against an order to leave their halls, the latest in a wave of campus demonstrations. Officials cited an energy shortage and influenza....",
+  "leadSummary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "New euro banknotes trigger French culture war",
+          "text": "How David Lisnard used social media to barge into the French presidential race",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "France, Italy resist EU call to limit Russian tourists",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Ireland has another stab at deal on ‘Made in Europe’ and car CO2 standards",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
         },
         {
-          "text": "France’s free marketeers seek revenge with Lisnard",
+          "text": "A meatless EU summit",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,19 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "DW",
+          "text": "Ireland has another stab at deal on ‘Made in Europe’ and car CO2 standards",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
+        },
+        {
+          "text": "Ulrich Sigmund is not in fact the first far-right German minister since World War II",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "SPD: Schwesig will Hubertus Heil als Co-Vorsitzenden vorschlagen",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Kommentar: Manuela Schwesig droht der Schulz-Zug",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "MEPs press EU Commission to speed up delayed Russian oil ban, before descending into row over German war crimes, Moscow visits, and nuclear threats",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Young minimum-wage workers to see net pay rise by up to 26 percent",
+          "text": "Former minister Micky Adriaansens narrowly wins VVD Senate candidate vote",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Dutch court convicts three German men for assault that killed 23-year-old",
+          "text": "New victims found after driving instructor convicted of raping 16-year-old student",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "NS sees more overcrowded trains as passenger numbers rise 2.7 percent",
+          "text": "Dutch Prime Minister Rob Jetten reveals first child with fiancé is due in April",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -81,15 +81,14 @@
           "industryName": "Technology"
         },
         {
-          "text": "France, Italy resist EU call to limit Russian tourists",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Stellantis shares down 9% as payments to suppliers postponed after production stops",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
         },
         {
-          "text": "Intesa tra Leonardo e Regione Liguria su sviluppo di Ai e cibersicurezza",
-          "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "leonardo"
+          "text": "Ireland has another stab at deal on ‘Made in Europe’ and car CO2 standards",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
         }
       ]
     },
@@ -99,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "TV4 Nyheterna klandras för bild på norska kungaparet",
+          "text": "Truls Möregårdh vann i Eskilstuna – dagar efter stortävlingen i Hongkong",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Hyresvärd i Halmstad åtalas för att ha stulit el från sin hyresgäst",
+          "text": "Viktor Gyökeres vinner Guldbollen 2026",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Lärare satte tejp över barns munnar – döms i hovrätten",
+          "text": "Influensa och covid ökar – två sjukhus i stabsläge",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
