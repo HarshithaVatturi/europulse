@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "editionNumber": 120,
   "isDemo": false,
-  "leadSummary": "Funding for Ukraine and getting a deal on the EU's seven-year budget have been booted to 2027. But Kyiv got a positive signal on membership talks.",
+  "leadSummary": "Beijing also hailed \"significant progress\" with Washington, but stayed silent on extending a tariff truce with the US that expires next month.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Contre Vincent Bolloré, jugé pour corruption au Togo, la lourde charge du Parquet national financier",
+          "text": "VOLTAGE: Car-shaped gifts to EU capitals",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Possible anti-LGBTQ+ attack leaves French tourist with broken neck in Amsterdam",
+          "text": "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,7 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Dutch supermarket prices outpace Germany, Belgium and France by wide margin",
+          "text": "FIREPOWER: Defence SMEs get an EIB boost",
+          "industrySlug": "aerospace",
+          "industryName": "Aerospace"
+        },
+        {
+          "text": "FIRST AID: German advisers take aim at ‘sin industries’",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
+        },
+        {
+          "text": "German advisers urge crackdown on ‘sin industries’",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -44,19 +54,20 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Former minister Micky Adriaansens narrowly wins VVD Senate candidate vote",
+          "text": "Netherlands unemployment climbs to 4.2 percent in November",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Sierra Leone president hints he'll swap Bolle Jos for political refugee",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "New victims found after driving instructor convicted of raping 16-year-old student",
+          "text": "One hurt in stabbing near Utrecht Central Station; Victim sought help in station",
           "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Dutch Prime Minister Rob Jetten reveals first child with fiancé is due in April",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     },
@@ -66,19 +77,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "European Sleeper adds Eindhoven and Breda stops to Brussels-Milan night train route",
+          "text": "VOLTAGE: Car-shaped gifts to EU capitals",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Messico-Ue, Sheinbaum prevede la ratifica dell'accordo in Senato a febbraio",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Robot in frenata nel 2026, ma la ripresa è in arrivo",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
-          "text": "Venezuela, al via il quinto tavolo di dialogo tra chavismo e opposizione",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Per i robot ripresa rinviata al 2027",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -89,6 +100,16 @@
       "items": [
         {
           "text": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Styckad manskropp i Malmö identifierad efter 23 år",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lastbil har vält utanför gruva i Skellefteå – drivmedel läcker",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
