@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "editionNumber": 120,
   "isDemo": false,
-  "leadSummary": "Beijing also hailed \"significant progress\" with Washington, but stayed silent on extending a tariff truce with the US that expires next month.",
+  "leadSummary": "The main problem remains developing launch capabilities, where Europe is largely dependent on the U.S.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "VOLTAGE: Car-shaped gifts to EU capitals",
+          "text": "French explorer braves -43°C to cross Siberia by bike",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "France probes pro-Kremlin commentator Fedorova over ‘foreign influence’",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Holocaust survivor Ginette Kolinka's grandson to skip tribute over Le Pen party attendance",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "China to send two new pandas, Ziyu and Xingyun, to French zoo",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "France and Belgium deepen cooperation on nuclear deterrence",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -54,20 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands unemployment climbs to 4.2 percent in November",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Sierra Leone president hints he'll swap Bolle Jos for political refugee",
+          "text": "Dutch watchdog warns AI driving ‘500 data breaches per week’",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "One hurt in stabbing near Utrecht Central Station; Victim sought help in station",
+          "text": "Rotterdam accelerates construction of 15,000 homes by 2030",
           "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "industryName": "Technology"
+        },
+        {
+          "text": "2027 law changes that will affect your wallet",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -77,19 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "VOLTAGE: Car-shaped gifts to EU capitals",
+          "text": "Ireland’s life sciences sector lands €220m of fresh investment in a week [Partner Content]",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
+        },
+        {
+          "text": "Italy bans social media for under-13s",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Robot in frenata nel 2026, ma la ripresa è in arrivo",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Per i robot ripresa rinviata al 2027",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "VOLTAGE: Car-shaped gifts to EU capitals",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -99,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Zweedse juf beboet voor het dichtplakken van monden van 6-jarige leerlingen",
+          "text": "Två tjejer i Umeå frias för ”Katten i hatten”-hot",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Styckad manskropp i Malmö identifierad efter 23 år",
+          "text": "Kraftig ökning av influensa i Östersund – avloppsprover avslöjar smittläget",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Lastbil har vält utanför gruva i Skellefteå – drivmedel läcker",
+          "text": "Uppgifter: Nebels raderade filer kan ge svar om motiv",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
