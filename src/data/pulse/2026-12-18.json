@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "editionNumber": 121,
   "isDemo": false,
-  "leadSummary": "It’s not the Christmas present that EU leaders had hoped for. A canceled summit meant to agree on a new long-term budget has left Brussels and the capitals in limbo. As crucial elections in France,...",
+  "leadSummary": "The attack comes a month after a Ukrainian strike brought down a section of the bridge.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -15,7 +15,12 @@
           "industryName": "Technology"
         },
         {
-          "text": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+          "text": "The true cost of your Christmas tree",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "France’s crisis is an acute threat, but bailouts aren’t the answer",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -27,17 +32,18 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Martin Herrenknecht: „Ich glaube inzwischen, die Grünen sind offener als die SPD“",
+          "text": "US Congress backs 15-year ban on Chinese cars after last-minute change benefits Mercedes-Benz",
+          "industrySlug": "automotive",
+          "industryName": "Automotive",
+          "companySlug": "mercedes-benz"
+        },
+        {
+          "text": "Börsenskandale: Was können die Anleger daraus lernen?",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Notenbanken: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Turniere 2030 und 2034: Netflix sichert sich US-Übertragungsrechte für Fußball-WM",
+          "text": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -49,7 +55,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Moskeebestuur stelt bouwceremonie in Enschede uit om aangekondigde demonstraties",
+          "text": "The true cost of your Christmas tree",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Video: Man injured, arrested as suspect in second blast at the same Hillegom house",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dutch dredging company Boskalis leaving the Netherlands after 116 years",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -66,14 +82,14 @@
           "industryName": "Construction"
         },
         {
-          "text": "Petrobras studia dati sismici del Golfo del Messico per un'intesa con Pemex",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Nucleare, «in Italia fino a 500 aziende pronte per la filiera»",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         },
         {
-          "text": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Suez, il traffico sale e si prefigura una riduzione dei noli",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -83,9 +99,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Swedish regions face healthcare squeeze under stopgap 2027 budget [Partner Content]",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Man döms för mångmiljonbedrägerier",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Bands fast och torterades i Umeå – fyra döms för grov misshandel och människorov",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
