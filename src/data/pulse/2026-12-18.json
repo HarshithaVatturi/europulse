@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "editionNumber": 121,
   "isDemo": false,
-  "leadSummary": "European industrial momentum pivots on sovereign technological sovereignty, cross-border energy grids, and talent recruitment.",
+  "leadSummary": "It’s not the Christmas present that EU leaders had hoped for. A canceled summit meant to agree on a new long-term budget has left Brussels and the capitals in limbo. As crucial elections in France,...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,14 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "POLITICO’s festive roundtable: Europe’s budget baubles and New Year’s resolutions",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +27,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Martin Herrenknecht: „Ich glaube inzwischen, die Grünen sind offener als die SPD“",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Notenbanken: Bank of Japan hebt Leitzins auf höchsten Stand seit 1995",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Turniere 2030 und 2034: Netflix sichert sich US-Übertragungsrechte für Fußball-WM",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,9 +49,9 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Moskeebestuur stelt bouwceremonie in Enschede uit om aangekondigde demonstraties",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -46,9 +61,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Naked MEPs and Italian cocktails: What really should be on the new euro banknotes",
+          "industrySlug": "construction",
+          "industryName": "Construction"
+        },
+        {
+          "text": "Petrobras studia dati sismici del Golfo del Messico per un'intesa con Pemex",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
