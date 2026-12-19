@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "editionNumber": 122,
   "isDemo": false,
-  "leadSummary": "Dutch fire departments are preparing for another demanding New Year’s Eve, with additional personnel being deployed and emergency services urging the public to reserve the 112 emergency number for...",
+  "leadSummary": "Als ehemalige Vorsitzende der Grünen Jugend polarisiert Jette Nietzard wie kaum eine andere. Beim Spaziergang rund um das Kottbusser Tor prallen im Gespräch mit Gordon Repinski harte...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Patrimoine d’Emmanuel Macron : le président à perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Le régime matrimonial est-il vraiment pour la vie ?",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Soziale Medien: Abgeordnete – EU soll gegen Wahlmanipulation auf TikTok vorgehen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "US-Kongress: US-Demokraten stellen Gesetzespläne für ihre neuen Mehrheiten vor",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Nvidia-Skandal: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         }
       ]
     },
@@ -56,9 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Perù, confermati 14 anni di carcere per l'ex presidente Vizcarra",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -68,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Vittnesmål: Casinodaddy lurar sin publik – spelar för låtsaspengar",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Ricky, 37, jobbade vid SSAB – har besvär ett halvår senare",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Här är Sveriges minsta (?) lysande adventsljusstake",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
