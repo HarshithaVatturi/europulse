@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "editionNumber": 123,
   "isDemo": false,
-  "leadSummary": "A 31-year-old man from The Hague was shot during a large fight involving 10 to 15 people in Amsterdam early Saturday, police <a href=\"https://www.politie.nl/nieuws/2026/december/19/05-getuigen-gezo...",
+  "leadSummary": "Former prime minister Benjamin Netanyahu had earlier told his supporters he would fight against Gadi Eisenkot's new government \"in the streets and everywhere.\"",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Russian drones turn Ukrainian city into kill zone",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "Live: Ukraine launches new attack on key bridge to Crimea, Russia says",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "In Kharkiv, Some People collective keeps culture alive despite war",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Dutch warned not to approach escaped German inmate who may have fled to the Netherlands",
+          "text": "Verdacht: Bericht: US-Geheimdienste machen Russland für Explosionen in Serbien verantwortlich",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
+        },
+        {
+          "text": "Bahn: Bilger will Ticketschranken an deutschen Bahnhöfen testen",
           "industrySlug": "technology",
           "industryName": "Technology"
+        },
+        {
+          "text": "+++ Newsblog USA +++: US-Vizepräsident Vance auf konservativer Konferenz ausgebuht",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         }
       ]
     },
@@ -34,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Video: 31-year-old man from The Hague shot in Amsterdam brawl involving 10-15 people",
+          "text": "Escaped German inmate caught in Bonn after reports he might head to the Netherlands",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Video: Rare West African chimpanzee born at Safaripark Beekse Bergen",
+          "text": "Dutch suspect accused of organizing deadly Overasselt attack arrested in Morocco",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Dutch warned not to approach escaped German inmate who may have fled to the Netherlands",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Dutch police teams allowed to use new air-powered weapons during New Year's Eve",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -56,14 +76,20 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+          "text": "Parool: man opgepakt in Marokko, mogelijk betrokken bij aansturing aanval Overasselt",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Oltre i chip: l’altra Etna Valley ha le fabbriche, ora cerca i mercati",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors",
+          "companySlug": "abb"
+        },
+        {
+          "text": "Disordini a Tel Aviv, 45 arresti e 43 agenti feriti. Eisenkot: 'Non cederemo alle violenze'",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         }
       ]
     },
@@ -73,9 +99,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Stenberg förlänger sviten på nytt – kommentatorn tappar det",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
