@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "editionNumber": 123,
   "isDemo": false,
-  "leadSummary": "European industrial momentum pivots on sovereign technological sovereignty, cross-border energy grids, and talent recruitment.",
+  "leadSummary": "A 31-year-old man from The Hague was shot during a large fight involving 10 to 15 people in Amsterdam early Saturday, police <a href=\"https://www.politie.nl/nieuws/2026/december/19/05-getuigen-gezo...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -22,9 +22,9 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Dutch warned not to approach escaped German inmate who may have fled to the Netherlands",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,9 +34,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Video: 31-year-old man from The Hague shot in Amsterdam brawl involving 10-15 people",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Video: Rare West African chimpanzee born at Safaripark Beekse Bergen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dutch warned not to approach escaped German inmate who may have fled to the Netherlands",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -46,9 +56,14 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
