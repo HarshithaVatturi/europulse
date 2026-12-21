@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "editionNumber": 124,
   "isDemo": false,
-  "leadSummary": "Australia's defence ministry did not respond to a request for comment and the federal police declined to comment on the legality of the escapade.",
+  "leadSummary": "The 37th edition coincided with the 60th anniversary of the founding of the Carthage Film Days in 1966 by Tunisian director and critic Taher Cheriaa, whose name is linked to a festival that's...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
+          "text": "French pilot Killian Rousseau wins Drone Racing World Cup in Macau",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "French foreign minister briefly enters Gaza to help deliver aid",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Jordan executes nine convicted of terrorism offences",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
+          "text": "More EU countries in talks to join UK defense procurement scheme",
+          "industrySlug": "aerospace",
+          "industryName": "Aerospace"
+        },
+        {
+          "text": "Slovenia tops The Economist's ranking of best-performing economies in 2026",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "INTERVIEW: ‘Simply not enough’, agency boss explains foreign nurse recruitment",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "INTERVIEW: Canada asks Germany for EU ‘associate’ membership",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Marktbericht: Letzte Chance für DAX-Endspurt",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -59,14 +59,14 @@
           "industryName": "Technology"
         },
         {
-          "text": "White Christmas unlikely this year in the Netherlands as temperatures set to reach 13°C",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Two MPs leave right-wing Group Markuszower for Keijzer's newly formed conservative party",
+          "text": "Six sentenced to up to 20 years for attempted murder of Iranian activist in Haarlem",
           "industrySlug": "technology",
           "industryName": "Technology"
+        },
+        {
+          "text": "Pension fund ABP invests €630 million in rental housing, adding 1,862 homes",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -76,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Mosca, 'colpito il ponte Vantovy a Zaporizhzhia'",
+          "text": "US Farm Bill lets American food producers use Italian DOP names as generic terms",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Siccità, il Canale di Panama riduce il pescaggio massimo delle navi",
+          "text": "Over to you, Lithuania",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Australia: commissione inchiesta, a Bondi Beach solo 4 agenti per 1.000 persone",
+          "text": "Italy eyes Rwanda migrant deportation centre",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -103,14 +103,15 @@
           "industryName": "Technology"
         },
         {
-          "text": "Rekordmånga barn och unga får obesitasläkemedel",
+          "text": "Ministern om att fler barn får medicin mot obesitas: ”Inte konstigt”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Hur blir vädret på jul? Chatta med SVT:s meteorolog",
+          "text": "Razzia mot gruvbolag – småsparare drabbade",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     }
