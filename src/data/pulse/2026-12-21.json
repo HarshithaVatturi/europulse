@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "editionNumber": 124,
   "isDemo": false,
-  "leadSummary": "Feyenoord collapsed in the second half to lose 4-1 at home to FC Twente on Sunday squandering a halftime lead after 19-year-old Shaqueel van Persie was sent off shortly after the restart.",
+  "leadSummary": "Australia's defence ministry did not respond to a request for comment and the federal police declined to comment on the legality of the escapade.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Lisnard’s online reach catches up with Le Pen and Mélenchon, study finds",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Jordan executes nine convicted of terrorism offences",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,7 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Train services between Coevorden and Germany resume Monday after rail sabotage",
+          "text": "INTERVIEW: ‘Simply not enough’, agency boss explains foreign nurse recruitment",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "INTERVIEW: Canada asks Germany for EU ‘associate’ membership",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Marktbericht: Letzte Chance für DAX-Endspurt",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Feyenoord's struggles continue with heavy home defeat to FC Twente",
+          "text": "Dutch supermarkets face scrutiny as EU food chain debate heats up",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Chemical manufacturer Chemours discharged 15 more types of PFAS than allowed: Greenpeace",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "White Christmas unlikely this year in the Netherlands as temperatures set to reach 13°C",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
-          "text": "Train services between Coevorden and Germany resume Monday after rail sabotage",
+          "text": "Two MPs leave right-wing Group Markuszower for Keijzer's newly formed conservative party",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,12 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Panama, 37 anni dopo l'invasione Usa ancora vittime senza nome",
+          "text": "Mosca, 'colpito il ponte Vantovy a Zaporizhzhia'",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Messico, i partiti di opposizione Pan e Pri si alleano per la Camera 2027",
+          "text": "Siccità, il Canale di Panama riduce il pescaggio massimo delle navi",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Australia: commissione inchiesta, a Bondi Beach solo 4 agenti per 1.000 persone",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -73,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "EU health in 2026: A year of Trump turmoil and Swedish drama",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Rekordmånga barn och unga får obesitasläkemedel",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Hur blir vädret på jul? Chatta med SVT:s meteorolog",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
