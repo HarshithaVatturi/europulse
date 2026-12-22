@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "editionNumber": 125,
   "isDemo": false,
-  "leadSummary": "The US House of Representatives has unanimously passed legislation tightening controls on exports of advanced semiconductor chips to China, prompting Beijing to threaten retaliatory measures and...",
+  "leadSummary": "From restoring access to water in Syria to creating opportunities for women and young people, Alwaleed Philanthropies is focusing on long-term development tailored to local needs.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "US lawmakers pass bill tightening AI chip exports to China",
-          "industrySlug": "semiconductors",
-          "industryName": "Semiconductors"
+          "text": "Argentine court to rule if Maradona killed by negligent doctors",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Live: Macron to meet with Lebanese president in Beirut",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,10 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
-          "industrySlug": "semiconductors",
-          "industryName": "Semiconductors",
-          "companySlug": "asml"
+          "text": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Wirtschaft vor acht vom 21.12.2026",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -35,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "12 motorists fined €200 each for Christmas light procession in Groningen",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
-        },
-        {
-          "text": "National health office wants faster approval of new medicines under revised system",
+          "text": "More than half of Dutch hospitality businesses closing partly or fully over Christmas",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Two Amsterdam teens on a fatbike accused of groping, assaulting 27 women since October",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Doctors warn of serious injuries from fireworks marketed as child-friendly",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "ProRail investigates AI-powered camera surveillance at train stations",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -57,7 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+          "text": "Accordo Ceb-Icsc, prestito da 150 milioni per impianti sportivi e culturali",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Merz respinge la commissione di verifica del Senato per il veto su Afd",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Pechino, 'restrizioni Usa sui chip riprovevoli e oltraggiose'",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -69,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Forskare om exploateringen i Storhogna: ”Kommunen saknade broms”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Så kan VR-glasögon hjälpa mot nacksmärta: ”Kul rehab”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Topparna vädjar till regeringen: Stoppa försäljningen av fjärrvärme",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
