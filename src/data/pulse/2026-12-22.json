@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "editionNumber": 125,
   "isDemo": false,
-  "leadSummary": "Baghdad condemned the Dhi Qar strike as a violation of sovereignty without naming a culprit, while Kataib Hezbollah militia blamed the US and Israel. Meanwhile, the IRGC said it hit a Patriot...",
+  "leadSummary": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "US pacific northwest hit by snowstorm",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+          "industrySlug": "aerospace",
+          "industryName": "Aerospace"
         },
         {
-          "text": "Increasing data breaches in France",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "How the Nvidia scandal rattled the US in the AI race with China",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         },
         {
-          "text": "Egyptologists uncover site linked to Ramses II's son",
+          "text": "Lebanon: French president has vowed to support government",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -42,7 +42,7 @@
           "industryName": "Technology"
         },
         {
-          "text": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
+          "text": "Merz rejects commission to examine AfD ban",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,19 +54,20 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Baby suffers injuries after being placed in scalding bath at daycare in Benningbroek",
+          "text": "The EU and Dutch were both asleep at the wheel on impact of new US chip sanctions",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "asml"
+        },
+        {
+          "text": "Police renew hunt for Bulgarian man convicted over fatal robbery of German in 2022",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Man planned asylum seeker attack to get close to suspect in 17-year-old's murder",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Government probes risks of AI-powered toys after reports of sexual, harmful responses",
-          "industrySlug": "ai",
-          "industryName": "AI"
+          "text": "Dutch firefighters warn high-rise buildings lack adequate fire safety measures",
+          "industrySlug": "construction",
+          "industryName": "Construction"
         }
       ]
     },
@@ -98,19 +99,20 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "New DNA twist frees man convicted of decades old farm murders",
+          "text": "Hög sjukfrånvaro i vården – ansträngt läge i Västmanland",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Wolverine boost in Sweden",
+          "text": "Svenska Emma dokumenterar våldet på Västbanken",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Sweden's new laws in 2027 — how they affect you",
+          "text": "Klimatet, månen och El Niño bakom extremblött väder på Stillahavskusten",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     }
