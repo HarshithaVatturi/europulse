@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "editionNumber": 126,
   "isDemo": false,
-  "leadSummary": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes....",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,12 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+          "text": "France extends ban on pesticide-tainted food imports",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Amsterdam man convicted after violent behavior diverted Transavia flight to France",
+          "text": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -27,7 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Police renew hunt for Bulgarian man convicted over fatal robbery of German in 2022",
+          "text": "Wenn Unternehmen für einen guten Zweck spenden",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Gute Chance auf weitere Kursgewinne",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -39,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
+          "text": "First fine in Enschede fatbike ban upheld; Case headed to court",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Amsterdam allocates €6 million to help low-income households tackle energy poverty",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
           "text": "Dutch police to prioritize safety over enforcing fireworks ban on New Year's Eve",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Police renew hunt for Bulgarian man convicted over fatal robbery of German in 2022",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Dutch firefighters warn high-rise buildings lack adequate fire safety measures",
-          "industrySlug": "construction",
-          "industryName": "Construction"
         }
       ]
     },
@@ -61,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Milei, 'nel 2027 120 miliardi contro ogni tentativo destabilizzatore'",
+          "text": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Perù, Fujimori annuncia emergenza elettrica dal primo gennaio 2027",
+          "text": "Senegal secures $2 billion IMF loan as debt restructuring looms",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+          "text": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -83,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Sweden sees record number of wanted suspects arrested abroad",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Ubåtar i Östersjön stor utmaning för Nato – därför är de svåra att upptäcka",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
