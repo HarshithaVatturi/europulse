@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "editionNumber": 126,
   "isDemo": false,
-  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 23rd, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "leadSummary": "The latest strikes deepen tensions between the two neighbours following a deadly attack on a major mining project in Pakistan, with both sides offering conflicting accounts of the casualties.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France extends ban on pesticide-tainted food imports",
+          "text": "France's 2027 presidential election brought forward to avoid post-May Day vote",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+          "text": "\"Carol of the bells\" returns to Kyiv",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+          "text": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Wenn Unternehmen für einen guten Zweck spenden",
+          "text": "DW",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+          "text": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Gute Chance auf weitere Kursgewinne",
+          "text": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "First fine in Enschede fatbike ban upheld; Case headed to court",
+          "text": "Daily News 23 / 12 / 2026",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Amsterdam allocates €6 million to help low-income households tackle energy poverty",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "Dutch police to prioritize safety over enforcing fireworks ban on New Year's Eve",
+          "text": "Arkel and Amsterdam neighborhood turn homes into Christmas attractions",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -76,9 +76,9 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Russia steps up attacks on Ukrainian cities before Christmas ceasefire; Italy reportedly to donate Eurofighters(Ukraine Battlefield update, day 1,762)",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
           "text": "Senegal secures $2 billion IMF loan as debt restructuring looms",
@@ -86,9 +86,9 @@
           "industryName": "Technology"
         },
         {
-          "text": "PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Energie: Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -98,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden sees record number of wanted suspects arrested abroad",
+          "text": "Trafikolycka E6an Halmstad Norra",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Hollywood sörjer Clint Eastwood: ”Han formade amerikansk film”",
+          "text": "Nordanstigs kommun får miljonböter efter dödsolyckan i Hassela",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ubåtar i Östersjön stor utmaning för Nato – därför är de svåra att upptäcka",
+          "text": "Här hjälper de utsatta familjer att ha råd med julen",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
