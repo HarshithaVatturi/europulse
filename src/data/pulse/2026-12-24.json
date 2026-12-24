@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "editionNumber": 127,
   "isDemo": false,
-  "leadSummary": "The military is now authorised to take out drones in those zones without first alerting the police",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 24th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,7 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "US and China extend trade truce by six months, freezing tariffs until July",
+          "text": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Let them eat foie gras! France falls out over Christmas hampers",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "The last supermoon of the year lights up skies around the world",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -22,12 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "+++ Newsblog USA +++: US-Demokraten wollen Kryptogeschäft der Trump-Familie prüfen",
+          "text": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+          "text": "The top 10 EUobserver stories of 2026",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -39,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Belgium's planned toll, strongly opposed in the Netherlands, may miss its May 1 deadline",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "The top 10 EUobserver stories of 2026",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
-          "text": "The number of traffic offenders required to take correctional courses continues to rise",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "International Criminal Court seeks to move accounts to Central Bank amid U.S. sanctions",
+          "industrySlug": "finance-banking",
+          "industryName": "Finance & Banking"
         },
         {
-          "text": "Dutch seal sanctuary avoids bankruptcy after reaching deal with creditors",
+          "text": "Dutch PM Jetten warns healthcare spending growth cannot be sustained",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -61,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Esportazioni del Messico +44,3% annuo a novembre spinte dall'elettronica",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "EssilorLuxottica buys Canada's New Look Vision Group, adding nearly 500 North American stores",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "Onu, America Latina e Caraibi rivendicano il prossimo segretario generale",
+          "text": "The top 10 EUobserver stories of 2026",
           "industrySlug": "robotics",
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "Bolivia, 17 minatori salvati dalla miniera allagata a Sorata",
+          "text": "Fomas, shopping hi tech e investimenti in corsa",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -83,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Polisen till Yle: Misstänkta drönaren i Finland hittad",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Flera politiker kritiserar dopp i grytan: ”Uppblött bröd”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
