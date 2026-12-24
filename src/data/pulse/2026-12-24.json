@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "editionNumber": 127,
   "isDemo": false,
-  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 24th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "leadSummary": "Bethlehem's Manger Square came alive with festive decorations, scouts and families on Christmas Eve. The celebrations carried a message of peace, hope and solidarity with the Palestinian people.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -20,7 +20,7 @@
           "industryName": "Technology"
         },
         {
-          "text": "The last supermoon of the year lights up skies around the world",
+          "text": "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,6 +32,11 @@
       "countryName": "Germany",
       "items": [
         {
+          "text": "Germany explores new curbs on drug discounts amid EU dispute",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
           "industrySlug": "technology",
           "industryName": "Technology"
@@ -40,11 +45,6 @@
           "text": "The top 10 EUobserver stories of 2026",
           "industrySlug": "robotics",
           "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-          "industrySlug": "technology",
-          "industryName": "Technology"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
+          "text": "Dutch court bans Meta smart glasses over privacy concerns",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "The top 10 EUobserver stories of 2026",
           "industrySlug": "robotics",
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "International Criminal Court seeks to move accounts to Central Bank amid U.S. sanctions",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
-        },
-        {
-          "text": "Dutch PM Jetten warns healthcare spending growth cannot be sustained",
+          "text": "Syrian asylum seeker arrested in Ede on suspicion of planning terrorist attack",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -86,7 +86,7 @@
           "industryName": "Robotics & Automation"
         },
         {
-          "text": "Fomas, shopping hi tech e investimenti in corsa",
+          "text": "« L’IA annonce une nouvelle ère dont elle sera la signature, mais l’année 2026 a été celle des avertissements »",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Polisen till Yle: Misstänkta drönaren i Finland hittad",
+          "text": "Så var julaftonstravet på Sundbyholm",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Flera politiker kritiserar dopp i grytan: ”Uppblött bröd”",
+          "text": "Kvinna hittad död i bostad i Västerås – polisen utreder misstänkt mord",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Nu har BB i Lycksele öppet på julen – första gången på sex år",
+          "text": "Dumpad innan jul – nu firar Christofer med främlingar",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
