@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-25T08:37:07.481Z",
+  "lastUpdated": "2026-12-25T16:15:53.204Z",
   "totalSources": 89,
   "activeSources": 52,
   "skippedSources": 4,
   "failedSources": 27,
   "linkOutSources": 6,
-  "totalNewsItems": 8696,
-  "totalJobPostings": 28445,
+  "totalNewsItems": 8850,
+  "totalJobPostings": 28544,
   "durationSeconds": 56,
   "sources": [
     {
@@ -15,10 +15,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 50,
-      "durationMs": 173,
-      "lastSuccess": "2026-12-25T08:36:11.408Z"
+      "durationMs": 339,
+      "lastSuccess": "2026-12-25T16:14:57.731Z"
     },
     {
       "id": "euronews-europe",
@@ -28,8 +28,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 50,
-      "durationMs": 78,
-      "lastSuccess": "2026-12-25T08:36:11.345Z"
+      "durationMs": 280,
+      "lastSuccess": "2026-12-25T16:14:57.710Z"
     },
     {
       "id": "euractiv",
@@ -39,8 +39,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 100,
-      "durationMs": 429,
-      "lastSuccess": "2026-12-25T08:36:11.697Z"
+      "durationMs": 556,
+      "lastSuccess": "2026-12-25T16:14:57.987Z"
     },
     {
       "id": "politico-eu",
@@ -51,7 +51,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 250
+      "durationMs": 114
     },
     {
       "id": "euobserver",
@@ -59,10 +59,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 962,
-      "lastSuccess": "2026-12-25T08:36:12.232Z"
+      "durationMs": 1667,
+      "lastSuccess": "2026-12-25T16:14:59.101Z"
     },
     {
       "id": "ec-press-corner",
@@ -72,8 +72,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 372,
-      "lastSuccess": "2026-12-25T08:36:11.717Z"
+      "durationMs": 465,
+      "lastSuccess": "2026-12-25T16:14:58.012Z"
     },
     {
       "id": "eurostat-news",
@@ -84,7 +84,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 407
+      "durationMs": 552
     },
     {
       "id": "ecb-press",
@@ -94,8 +94,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 15,
-      "durationMs": 364,
-      "lastSuccess": "2026-12-25T08:36:11.883Z"
+      "durationMs": 581,
+      "lastSuccess": "2026-12-25T16:14:58.312Z"
     },
     {
       "id": "eurofound-news",
@@ -106,7 +106,7 @@
       "httpStatus": 429,
       "error": "HTTP 429 Too Many Requests",
       "itemsCount": 0,
-      "durationMs": 6754
+      "durationMs": 6513
     },
     {
       "id": "eea-press",
@@ -117,7 +117,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 593
+      "durationMs": 731
     },
     {
       "id": "eu-osha-news",
@@ -128,7 +128,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 818
+      "durationMs": 842
     },
     {
       "id": "cedefop-news",
@@ -139,7 +139,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 405
+      "durationMs": 499
     },
     {
       "id": "oecd-newsroom",
@@ -150,7 +150,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 44
+      "durationMs": 80
     },
     {
       "id": "dw-business",
@@ -160,8 +160,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 2685,
-      "lastSuccess": "2026-12-25T08:36:14.961Z"
+      "durationMs": 184,
+      "lastSuccess": "2026-12-25T16:14:58.995Z"
     },
     {
       "id": "dw-europe",
@@ -171,8 +171,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 2650,
-      "lastSuccess": "2026-12-25T08:36:14.939Z"
+      "durationMs": 180,
+      "lastSuccess": "2026-12-25T16:14:59.004Z"
     },
     {
       "id": "tagesschau-wirtschaft",
@@ -182,8 +182,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 24,
-      "durationMs": 3062,
-      "lastSuccess": "2026-12-25T08:36:15.372Z"
+      "durationMs": 708,
+      "lastSuccess": "2026-12-25T16:14:59.703Z"
     },
     {
       "id": "handelsblatt",
@@ -192,9 +192,9 @@
       "feedType": "rss",
       "status": "active",
       "httpStatus": 200,
-      "itemsCount": 25,
-      "durationMs": 3023,
-      "lastSuccess": "2026-12-25T08:36:15.656Z"
+      "itemsCount": 26,
+      "durationMs": 754,
+      "lastSuccess": "2026-12-25T16:14:59.758Z"
     },
     {
       "id": "france24-en",
@@ -204,8 +204,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 24,
-      "durationMs": 154,
-      "lastSuccess": "2026-12-25T08:36:15.093Z"
+      "durationMs": 197,
+      "lastSuccess": "2026-12-25T16:14:59.298Z"
     },
     {
       "id": "rfi-en",
@@ -214,9 +214,9 @@
       "feedType": "rss",
       "status": "active",
       "httpStatus": 200,
-      "itemsCount": 21,
-      "durationMs": 279,
-      "lastSuccess": "2026-12-25T08:36:15.240Z"
+      "itemsCount": 22,
+      "durationMs": 251,
+      "lastSuccess": "2026-12-25T16:14:59.355Z"
     },
     {
       "id": "les-echos-eco",
@@ -227,7 +227,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 265
+      "durationMs": 415
     },
     {
       "id": "le-monde-eco",
@@ -237,8 +237,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 176,
-      "lastSuccess": "2026-12-25T08:36:15.416Z"
+      "durationMs": 215,
+      "lastSuccess": "2026-12-25T16:14:59.570Z"
     },
     {
       "id": "maddyness",
@@ -248,8 +248,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 176,
-      "lastSuccess": "2026-12-25T08:36:15.534Z"
+      "durationMs": 280,
+      "lastSuccess": "2026-12-25T16:14:59.850Z"
     },
     {
       "id": "nos-nieuws",
@@ -259,8 +259,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 667,
-      "lastSuccess": "2026-12-25T08:36:16.039Z"
+      "durationMs": 736,
+      "lastSuccess": "2026-12-25T16:15:00.439Z"
     },
     {
       "id": "nl-times",
@@ -270,8 +270,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 89,
-      "lastSuccess": "2026-12-25T08:36:15.505Z"
+      "durationMs": 259,
+      "lastSuccess": "2026-12-25T16:14:59.972Z"
     },
     {
       "id": "fd-nl",
@@ -280,9 +280,9 @@
       "feedType": "rss",
       "status": "active",
       "httpStatus": 200,
-      "itemsCount": 40,
-      "durationMs": 284,
-      "lastSuccess": "2026-12-25T08:36:15.789Z"
+      "itemsCount": 39,
+      "durationMs": 416,
+      "lastSuccess": "2026-12-25T16:15:00.174Z"
     },
     {
       "id": "ansa-en",
@@ -292,8 +292,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 34,
-      "durationMs": 945,
-      "lastSuccess": "2026-12-25T08:36:16.479Z"
+      "durationMs": 1105,
+      "lastSuccess": "2026-12-25T16:15:00.955Z"
     },
     {
       "id": "il-sole-24-ore",
@@ -301,10 +301,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 12,
-      "durationMs": 306,
-      "lastSuccess": "2026-12-25T08:36:15.962Z"
+      "durationMs": 937,
+      "lastSuccess": "2026-12-25T16:15:00.909Z"
     },
     {
       "id": "rai-news",
@@ -315,7 +315,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 590
+      "durationMs": 861
     },
     {
       "id": "rtve-noticias",
@@ -326,7 +326,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 396
+      "durationMs": 711
     },
     {
       "id": "el-pais-en",
@@ -337,7 +337,7 @@
       "httpStatus": 370,
       "error": "HTTP 370 Unknown Error",
       "itemsCount": 0,
-      "durationMs": 690
+      "durationMs": 583
     },
     {
       "id": "cinco-dias",
@@ -348,7 +348,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 26
+      "durationMs": 18
     },
     {
       "id": "expansion",
@@ -358,8 +358,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 72,
-      "durationMs": 133,
-      "lastSuccess": "2026-12-25T08:36:16.512Z"
+      "durationMs": 61,
+      "lastSuccess": "2026-12-25T16:15:01.034Z"
     },
     {
       "id": "svt-nyheter",
@@ -369,8 +369,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 100,
-      "durationMs": 648,
-      "lastSuccess": "2026-12-25T08:36:17.032Z"
+      "durationMs": 455,
+      "lastSuccess": "2026-12-25T16:15:01.489Z"
     },
     {
       "id": "sr-english",
@@ -380,8 +380,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 749,
-      "lastSuccess": "2026-12-25T08:36:17.228Z"
+      "durationMs": 932,
+      "lastSuccess": "2026-12-25T16:15:01.967Z"
     },
     {
       "id": "the-local-se",
@@ -391,8 +391,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 1156,
-      "lastSuccess": "2026-12-25T08:36:17.668Z"
+      "durationMs": 1522,
+      "lastSuccess": "2026-12-25T16:15:02.672Z"
     },
     {
       "id": "dr-nyheder",
@@ -403,7 +403,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 553
+      "durationMs": 655
     },
     {
       "id": "the-local-dk",
@@ -413,8 +413,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 742,
-      "lastSuccess": "2026-12-25T08:36:17.774Z"
+      "durationMs": 1095,
+      "lastSuccess": "2026-12-25T16:15:02.587Z"
     },
     {
       "id": "nrk-nyheter",
@@ -424,8 +424,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 243,
-      "lastSuccess": "2026-12-25T08:36:17.471Z"
+      "durationMs": 283,
+      "lastSuccess": "2026-12-25T16:15:02.250Z"
     },
     {
       "id": "the-local-no",
@@ -435,8 +435,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 586,
-      "lastSuccess": "2026-12-25T08:36:17.868Z"
+      "durationMs": 1527,
+      "lastSuccess": "2026-12-25T16:15:03.671Z"
     },
     {
       "id": "yle-news",
@@ -446,8 +446,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 222,
-      "lastSuccess": "2026-12-25T08:36:17.693Z"
+      "durationMs": 182,
+      "lastSuccess": "2026-12-25T16:15:02.432Z"
     },
     {
       "id": "rte-business",
@@ -457,8 +457,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 50,
-      "durationMs": 130,
-      "lastSuccess": "2026-12-25T08:36:17.798Z"
+      "durationMs": 119,
+      "lastSuccess": "2026-12-25T16:15:02.551Z"
     },
     {
       "id": "irish-times-biz",
@@ -467,9 +467,9 @@
       "feedType": "rss",
       "status": "active",
       "httpStatus": 200,
-      "itemsCount": 16,
-      "durationMs": 210,
-      "lastSuccess": "2026-12-25T08:36:17.903Z"
+      "itemsCount": 11,
+      "durationMs": 185,
+      "lastSuccess": "2026-12-25T16:15:02.736Z"
     },
     {
       "id": "bbc-business",
@@ -479,8 +479,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 50,
-      "durationMs": 78,
-      "lastSuccess": "2026-12-25T08:36:17.852Z"
+      "durationMs": 98,
+      "lastSuccess": "2026-12-25T16:15:02.685Z"
     },
     {
       "id": "bbc-europe",
@@ -490,8 +490,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 22,
-      "durationMs": 75,
-      "lastSuccess": "2026-12-25T08:36:17.873Z"
+      "durationMs": 99,
+      "lastSuccess": "2026-12-25T16:15:02.771Z"
     },
     {
       "id": "guardian-business",
@@ -501,8 +501,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 19,
-      "durationMs": 143,
-      "lastSuccess": "2026-12-25T08:36:17.995Z"
+      "durationMs": 412,
+      "lastSuccess": "2026-12-25T16:15:03.097Z"
     },
     {
       "id": "city-am",
@@ -510,10 +510,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 200,
+      "httpStatus": 304,
       "itemsCount": 30,
-      "durationMs": 85,
-      "lastSuccess": "2026-12-25T08:36:17.953Z"
+      "durationMs": 272,
+      "lastSuccess": "2026-12-25T16:15:03.008Z"
     },
     {
       "id": "vrt-nws",
@@ -524,7 +524,7 @@
       "httpStatus": 410,
       "error": "HTTP 410 Gone",
       "itemsCount": 0,
-      "durationMs": 794
+      "durationMs": 602
     },
     {
       "id": "brussels-times",
@@ -535,7 +535,7 @@
       "httpStatus": 200,
       "error": "0 items parsed from XML",
       "itemsCount": 0,
-      "durationMs": 412
+      "durationMs": 704
     },
     {
       "id": "orf-news",
@@ -544,9 +544,9 @@
       "feedType": "rss",
       "status": "active",
       "httpStatus": 200,
-      "itemsCount": 32,
-      "durationMs": 1428,
-      "lastSuccess": "2026-12-25T08:36:19.381Z"
+      "itemsCount": 29,
+      "durationMs": 1074,
+      "lastSuccess": "2026-12-25T16:15:04.171Z"
     },
     {
       "id": "the-local-at",
@@ -556,8 +556,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 20,
-      "durationMs": 1479,
-      "lastSuccess": "2026-12-25T08:36:19.474Z"
+      "durationMs": 1119,
+      "lastSuccess": "2026-12-25T16:15:04.492Z"
     },
     {
       "id": "swissinfo-en",
@@ -568,7 +568,7 @@
       "httpStatus": 410,
       "error": "HTTP 410 Gone",
       "itemsCount": 0,
-      "durationMs": 1305
+      "durationMs": 539
     },
     {
       "id": "nzz-wirtschaft",
@@ -578,8 +578,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 32,
-      "durationMs": 384,
-      "lastSuccess": "2026-12-25T08:36:18.835Z"
+      "durationMs": 362,
+      "lastSuccess": "2026-12-25T16:15:04.074Z"
     },
     {
       "id": "tvp-world",
@@ -590,7 +590,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 670
+      "durationMs": 800
     },
     {
       "id": "notes-from-poland",
@@ -600,8 +600,8 @@
       "status": "active",
       "httpStatus": 304,
       "itemsCount": 12,
-      "durationMs": 66,
-      "lastSuccess": "2026-12-25T08:36:18.901Z"
+      "durationMs": 105,
+      "lastSuccess": "2026-12-25T16:15:04.276Z"
     },
     {
       "id": "portugal-resident",
@@ -609,10 +609,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 638,
-      "lastSuccess": "2026-12-25T08:36:19.539Z"
+      "durationMs": 726,
+      "lastSuccess": "2026-12-25T16:15:04.936Z"
     },
     {
       "id": "rtp-noticias",
@@ -622,8 +622,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 50,
-      "durationMs": 363,
-      "lastSuccess": "2026-12-25T08:36:19.701Z"
+      "durationMs": 996,
+      "lastSuccess": "2026-12-25T16:15:05.272Z"
     },
     {
       "id": "sifted",
@@ -633,8 +633,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 24,
-      "durationMs": 463,
-      "lastSuccess": "2026-12-25T08:36:19.844Z"
+      "durationMs": 786,
+      "lastSuccess": "2026-12-25T16:15:05.278Z"
     },
     {
       "id": "tech-eu",
@@ -645,7 +645,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 256
+      "durationMs": 141
     },
     {
       "id": "eu-startups",
@@ -653,10 +653,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 200,
+      "httpStatus": 304,
       "itemsCount": 10,
-      "durationMs": 213,
-      "lastSuccess": "2026-12-25T08:36:19.752Z"
+      "durationMs": 108,
+      "lastSuccess": "2026-12-25T16:15:04.749Z"
     },
     {
       "id": "silicon-canals",
@@ -666,8 +666,8 @@
       "status": "active",
       "httpStatus": 304,
       "itemsCount": 10,
-      "durationMs": 135,
-      "lastSuccess": "2026-12-25T08:36:19.755Z"
+      "durationMs": 172,
+      "lastSuccess": "2026-12-25T16:15:04.921Z"
     },
     {
       "id": "the-next-web",
@@ -677,8 +677,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 329,
-      "lastSuccess": "2026-12-25T08:36:20.030Z"
+      "durationMs": 445,
+      "lastSuccess": "2026-12-25T16:15:05.319Z"
     },
     {
       "id": "autonews-europe",
@@ -689,7 +689,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 710
+      "durationMs": 1245
     },
     {
       "id": "electrive",
@@ -697,10 +697,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 30,
-      "durationMs": 162,
-      "lastSuccess": "2026-12-25T08:36:19.914Z"
+      "durationMs": 319,
+      "lastSuccess": "2026-12-25T16:15:05.255Z"
     },
     {
       "id": "robot-report",
@@ -711,7 +711,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 98
+      "durationMs": 95
     },
     {
       "id": "manufacturing-global",
@@ -722,7 +722,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 71
+      "durationMs": 122
     },
     {
       "id": "aerospace-global-news",
@@ -730,10 +730,10 @@
       "type": "news",
       "feedType": "rss",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 103,
-      "lastSuccess": "2026-12-25T08:36:19.956Z"
+      "durationMs": 134,
+      "lastSuccess": "2026-12-25T16:15:05.412Z"
     },
     {
       "id": "esa-news",
@@ -744,7 +744,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 974
+      "durationMs": 888
     },
     {
       "id": "fashionunited",
@@ -754,8 +754,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 100,
-      "durationMs": 111,
-      "lastSuccess": "2026-12-25T08:36:20.026Z"
+      "durationMs": 116,
+      "lastSuccess": "2026-12-25T16:15:05.466Z"
     },
     {
       "id": "ee-times-europe",
@@ -766,7 +766,7 @@
       "httpStatus": 0,
       "error": "Request timed out",
       "itemsCount": 0,
-      "durationMs": 42007
+      "durationMs": 42005
     },
     {
       "id": "eures-news",
@@ -777,7 +777,7 @@
       "httpStatus": 404,
       "error": "HTTP 404 Not Found",
       "itemsCount": 0,
-      "durationMs": 292
+      "durationMs": 508
     },
     {
       "id": "study-in-europe",
@@ -788,7 +788,7 @@
       "httpStatus": 200,
       "error": "0 items parsed from XML",
       "itemsCount": 0,
-      "durationMs": 1235
+      "durationMs": 1046
     },
     {
       "id": "daad-news",
@@ -796,10 +796,10 @@
       "type": "official",
       "feedType": "rss",
       "status": "disabled-failed",
-      "httpStatus": 200,
-      "error": "0 items parsed from XML",
+      "httpStatus": 403,
+      "error": "HTTP 403 Forbidden",
       "itemsCount": 0,
-      "durationMs": 1571
+      "durationMs": 587
     },
     {
       "id": "erasmus-plus-news",
@@ -809,8 +809,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 10,
-      "durationMs": 412,
-      "lastSuccess": "2026-12-25T08:36:20.852Z"
+      "durationMs": 377,
+      "lastSuccess": "2026-12-25T16:15:06.543Z"
     },
     {
       "id": "arbeitnow",
@@ -820,8 +820,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 900,
-      "durationMs": 2739,
-      "lastSuccess": "2026-12-25T08:37:04.702Z"
+      "durationMs": 2843,
+      "lastSuccess": "2026-12-25T16:15:50.242Z"
     },
     {
       "id": "adzuna",
@@ -843,7 +843,7 @@
       "httpStatus": 403,
       "error": "HTTP 403 No match found for request",
       "itemsCount": 0,
-      "durationMs": 688
+      "durationMs": 571
     },
     {
       "id": "france-travail",
@@ -884,10 +884,10 @@
       "type": "jobs",
       "feedType": "json-api",
       "status": "active",
-      "httpStatus": 304,
+      "httpStatus": 200,
       "itemsCount": 7,
-      "durationMs": 111,
-      "lastSuccess": "2026-12-25T08:37:05.502Z"
+      "durationMs": 169,
+      "lastSuccess": "2026-12-25T16:15:50.983Z"
     },
     {
       "id": "himalayas",
@@ -896,9 +896,9 @@
       "feedType": "json-api",
       "status": "active",
       "httpStatus": 200,
-      "itemsCount": 4,
-      "durationMs": 126,
-      "lastSuccess": "2026-12-25T08:37:05.628Z"
+      "itemsCount": 3,
+      "durationMs": 162,
+      "lastSuccess": "2026-12-25T16:15:51.145Z"
     },
     {
       "id": "weworkremotely",
@@ -908,8 +908,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 3,
-      "durationMs": 82,
-      "lastSuccess": "2026-12-25T08:37:05.710Z"
+      "durationMs": 100,
+      "lastSuccess": "2026-12-25T16:15:51.245Z"
     },
     {
       "id": "ats-greenhouse-aggregate",
@@ -919,8 +919,8 @@
       "status": "active",
       "httpStatus": 200,
       "itemsCount": 60,
-      "durationMs": 1262,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "durationMs": 1457,
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     },
     {
       "id": "epso",
@@ -931,7 +931,7 @@
       "httpStatus": 200,
       "itemsCount": 0,
       "durationMs": 0,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     },
     {
       "id": "eures-portal",
@@ -942,7 +942,7 @@
       "httpStatus": 200,
       "itemsCount": 0,
       "durationMs": 0,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     },
     {
       "id": "linkedin-jobs",
@@ -953,7 +953,7 @@
       "httpStatus": 200,
       "itemsCount": 0,
       "durationMs": 0,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     },
     {
       "id": "indeed-eu",
@@ -964,7 +964,7 @@
       "httpStatus": 200,
       "itemsCount": 0,
       "durationMs": 0,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     },
     {
       "id": "stepstone",
@@ -975,7 +975,7 @@
       "httpStatus": 200,
       "itemsCount": 0,
       "durationMs": 0,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     },
     {
       "id": "welcome-to-the-jungle",
@@ -986,7 +986,7 @@
       "httpStatus": 200,
       "itemsCount": 0,
       "durationMs": 0,
-      "lastSuccess": "2026-12-25T08:37:06.972Z"
+      "lastSuccess": "2026-12-25T16:15:52.702Z"
     }
   ]
 }

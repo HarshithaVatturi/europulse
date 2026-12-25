@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "editionNumber": 128,
   "isDemo": false,
-  "leadSummary": "NORAD’s Christmas tradition continues as volunteers in Colorado track Santa’s global journey, logging billions of gifts delivered in real time.",
+  "leadSummary": "King Charles III leads the royal family at Sandringham’s Christmas service, while Queen Camilla misses the event as she recovers from seasonal flu.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+          "text": "The risks of online bets on clinical trials",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
+        },
+        {
+          "text": "Myanmar: Tense Christmas in Karen region",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+          "industrySlug": "aerospace",
+          "industryName": "Aerospace"
         }
       ]
     },
@@ -37,14 +37,14 @@
           "industryName": "Automotive"
         },
         {
-          "text": "Steuern: So viel Geld haben Steuerzahler 2027 weniger in der Tasche",
+          "text": "„Reese’s“: Oranger US-Klassiker im deutschen Süßwarenregal: Hershey’s erobert deutschen Markt",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "+++ Ukraine-Krieg +++: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Steuern: So viel Geld haben Steuerzahler 2027 weniger in der Tasche",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -54,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "More than 4 in 10 supermarkets to open on Christmas Day, 9 in 10 on Boxing Day",
+          "text": "From Turkey to New Amsterdam to the North Pole: the journey of Father Christmas",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Experts warn against overcommitting during Christmas holiday to reduce stress",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dutch radio campaign Serious Request raises record €18.6 million for Burn Foundation",
           "industrySlug": "robotics",
           "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Video: Several homes evacuated after major overnight fire in Assen",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "King Willem-Alexander to deliver 14th Christmas speech on Friday afternoon",
-          "industrySlug": "technology",
-          "industryName": "Technology"
         }
       ]
     },
@@ -76,6 +76,11 @@
       "countryName": "Italy",
       "items": [
         {
+          "text": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Totem: peperdure design-auto’s als rebellie tegen de wegwerp­maatschappij",
           "industrySlug": "automotive",
           "industryName": "Automotive"
@@ -84,11 +89,6 @@
           "text": "Voetbalmiljonair Quincy Promes was een grote speler in de coke, Romario een amateur die bolletjes ging slikken",
           "industrySlug": "automotive",
           "industryName": "Automotive"
-        },
-        {
-          "text": "Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'",
-          "industrySlug": "technology",
-          "industryName": "Technology"
         }
       ]
     },
@@ -98,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "En person omhändertagen efter brand på en balkong i Oxelösund",
+          "text": "Experterna om nedskjutna ryska roboten: ”Väldigt allvarligt”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Fridolina Rolfö om missfallen – och kampen för att bli mamma",
+          "text": "Experterna om sina starkaste OS-minnen: ”Det som jag tyvärr kommer ihåg”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Kulturnyheterna träffar de nya Harry Potter-skådespelarna",
+          "text": "Allt fler firar jul på hotell – antalet bokade rum har nästan fördubblats",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
