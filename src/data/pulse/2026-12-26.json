@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "editionNumber": 129,
   "isDemo": false,
-  "leadSummary": "The project intends to improve trade links between China and Europe and reduce freight transit distances to the Caspian Sea ports.",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "South America is grappling with El Niño weather phenomenon",
+          "text": "Serbia to hold presidential election",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ukraine: Several Russian strikes reported after Christmas truce ends",
+          "text": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "text": "Boko Haram attacks kill 56 in Chad",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -37,14 +37,14 @@
           "industryName": "Manufacturing"
         },
         {
-          "text": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Russians snap up new homes built on Ukraine 'graveyard'",
+          "industrySlug": "construction",
+          "industryName": "Construction"
         },
         {
-          "text": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Far right in power: How Europe's parties compare to AfD",
+          "industrySlug": "energy",
+          "industryName": "Energy"
         }
       ]
     },
@@ -54,20 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Three Dutch University Hospitals reach health insurance agreements for 2027",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
-        },
-        {
-          "text": "Curator of controversial, bankrupt au pair agency Nina.care threatens legal action",
+          "text": "Police discover more than 2,00 kilograms of illegal fireworks at Dutch cannabis farm",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Video: 4 injured in stabbing at The Hague home; Arrested suspect among victims",
+          "text": "Record number of Dutch youths seek help to quit vaping",
           "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "industryName": "Technology"
+        },
+        {
+          "text": "250 may lose their jobs as Teva's pharmaceutical factory in Haarlem expected to close",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
         }
       ]
     },
@@ -82,14 +81,14 @@
           "industryName": "Semiconductors"
         },
         {
-          "text": "Industria al palo, in un 2026 gelato da guerra e inflazione",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "«Aerospazio in crescita anche nei prossimi anni: grande opportunità per l’Italia»",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -99,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Per, 62, minns julen som hemlös: ”Folk sitter med två kronor i fickan”",
+          "text": "Svensk-amerikanska Jessica Meir kan bli första kvinnan på månen",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Sant eller falskt med Björn Ferry",
+          "text": "Netanyahu uppmanar till nya protester mot regeringen",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Se Sveriges matcher i junior-VM i ishockey – SVT sänder",
+          "text": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
