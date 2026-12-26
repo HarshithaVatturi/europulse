@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "editionNumber": 129,
   "isDemo": false,
-  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "leadSummary": "The project intends to improve trade links between China and Europe and reduce freight transit distances to the Caspian Sea ports.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "text": "South America is grappling with El Niño weather phenomenon",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+          "text": "Ukraine: Several Russian strikes reported after Christmas truce ends",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
-          "industrySlug": "semiconductors",
-          "industryName": "Semiconductors"
+          "text": "US warship spotted off the coast of Cuba amid mounting tensions",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+          "text": "Drunkenness and indifference: what a new Nazi memoir tells us about the ordinariness of evil",
+          "industrySlug": "manufacturing",
+          "industryName": "Manufacturing"
+        },
+        {
+          "text": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Five Dutch nationals arrested in Amsterdam over suspected ATM bombings in Germany",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
-        },
-        {
-          "text": "Forschungssicherheit: Bundesregierung sieht Sicherheitsrisiko bei chinesischen Gastforschern",
+          "text": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,19 +54,20 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Pet insurance claims peak at €6,500 in December as more animals swallow foreign objects",
+          "text": "Three Dutch University Hospitals reach health insurance agreements for 2027",
           "industrySlug": "finance-banking",
           "industryName": "Finance & Banking"
         },
         {
-          "text": "Millions of Christmas trees are sold in the Netherlands, but many end up as waste",
+          "text": "Curator of controversial, bankrupt au pair agency Nina.care threatens legal action",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Man arrested in Rotterdam after attacking police officer, two police dogs",
+          "text": "Video: 4 injured in stabbing at The Hague home; Arrested suspect among victims",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     },
@@ -81,14 +82,14 @@
           "industryName": "Semiconductors"
         },
         {
-          "text": "Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Industria al palo, in un 2026 gelato da guerra e inflazione",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         },
         {
-          "text": "Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "«Aerospazio in crescita anche nei prossimi anni: grande opportunità per l’Italia»",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -98,21 +99,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Så stökig var hemvändarkvällen i Sörmland",
-          "industrySlug": "ai",
-          "industryName": "AI"
+          "text": "Per, 62, minns julen som hemlös: ”Folk sitter med två kronor i fickan”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         },
         {
-          "text": "Modo-spelaren drabbades av allvarlig tarmsjukdom: ”Vem ska ta i mig?”",
+          "text": "Sant eller falskt med Björn Ferry",
           "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "industryName": "Technology"
         },
         {
-          "text": "180 skadade om dagen – här halkar flest i Sverige",
+          "text": "Se Sveriges matcher i junior-VM i ishockey – SVT sänder",
           "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "industryName": "Technology"
         }
       ]
     }
