@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "editionNumber": 129,
   "isDemo": false,
-  "leadSummary": "A 37-year-old Bulgarian man was arrested in Rotterdam after assaulting a motorcycle police officer and two police dogs while resisting arrest, police reported.",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Boko Haram attack kills more than 50 Chadian soldiers",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
+          "text": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Five Dutch nationals arrested in Amsterdam over suspected ATM bombings in Germany",
           "industrySlug": "finance-banking",
           "industryName": "Finance & Banking"
+        },
+        {
+          "text": "Forschungssicherheit: Bundesregierung sieht Sicherheitsrisiko bei chinesischen Gastforschern",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,19 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
+          "text": "Pet insurance claims peak at €6,500 in December as more animals swallow foreign objects",
+          "industrySlug": "finance-banking",
+          "industryName": "Finance & Banking"
+        },
+        {
+          "text": "Millions of Christmas trees are sold in the Netherlands, but many end up as waste",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Man arrested in Rotterdam after attacking police officer, two police dogs",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Amsterdam-based photographer Verhoeve releases book documenting everyday life in Ukraine",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Five Dutch nationals arrested in Amsterdam over suspected ATM bombings in Germany",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
         }
       ]
     },
@@ -56,13 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Helsinki, 'Aereo militare russo sospettato di aver violato il nostro spazio aereo\"",
-          "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "text": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         },
         {
-          "text": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "text": "Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Raid russi su Kiev, mezza città senz'acqua e almeno 11 feriti",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -74,9 +98,21 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Gisslandrama på rättspsyk i Nederländerna",
+          "text": "Så stökig var hemvändarkvällen i Sörmland",
+          "industrySlug": "ai",
+          "industryName": "AI"
+        },
+        {
+          "text": "Modo-spelaren drabbades av allvarlig tarmsjukdom: ”Vem ska ta i mig?”",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
+        },
+        {
+          "text": "180 skadade om dagen – här halkar flest i Sverige",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     }
