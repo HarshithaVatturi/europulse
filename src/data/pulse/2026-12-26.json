@@ -2,7 +2,7 @@
   "date": "2026-12-26",
   "editionNumber": 129,
   "isDemo": false,
-  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 26th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
+  "leadSummary": "The project intends to improve trade links between China and Europe and reduce freight transit distances to the Caspian Sea ports.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Serbia to hold presidential election",
+          "text": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+          "text": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Boko Haram attacks kill 56 in Chad",
+          "text": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,7 +54,7 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Police discover more than 2,00 kilograms of illegal fireworks at Dutch cannabis farm",
+          "text": "Police discover more than 2,700 kilograms of illegal fireworks at Dutch cannabis farm",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
@@ -81,12 +81,12 @@
           "industryName": "Semiconductors"
         },
         {
-          "text": "Eisenkot, 'difendere a oltranza il diritto di manifestare, ma respingere le menzogne'",
+          "text": "Cinema e audiovisivo, sul riparto dei fondi pesa la quota Sud",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
+          "text": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,17 +98,18 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Svensk-amerikanska Jessica Meir kan bli första kvinnan på månen",
+          "text": "Protester stoppar flygtrafiken i Beirut",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Netanyahu uppmanar till nya protester mot regeringen",
+          "text": "Skräpmatsförbud nära skolor ska stoppa fetmakris i Indien",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         },
         {
-          "text": "Timmar efter vapenvilan: Dödliga attacker i Ukraina",
+          "text": "Nya protester i Israel – efter Netanyahus uppmaning",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
