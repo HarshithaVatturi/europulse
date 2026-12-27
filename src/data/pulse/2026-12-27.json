@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "editionNumber": 130,
   "isDemo": false,
-  "leadSummary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+  "leadSummary": "Real global house prices have fallen for 16 consecutive quarters, a record since 2008. From 2010 to 2025, Italian nominal prices fell 2%, versus a 61% rise in the EU.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,17 +10,17 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+          "text": "Hasina faces arrest threat from Bangladeshi government",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Serbians vote in presidential election overshadowed by a deadly factory blast",
+          "text": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,17 +32,18 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
+          "text": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         },
         {
-          "text": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Jeannette zu Fürstenberg: Nach IPOs von SpaceX und Anthropic: „Da verblasst alles andere“",
+          "industrySlug": "aerospace",
+          "industryName": "Aerospace"
         },
         {
-          "text": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
+          "text": "USA: „Wird keine Kapitulation geben“ – Kuba wartet auf Trumps Angriff",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,17 +55,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands records second-warmest Christmas at 11.9°C",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Amsterdam closes nearly three times as many restaurants this year over pest infestations",
+          "text": "Netherlands to see 4 to 7°C as colder weather approaches around New Year's Eve",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Major fire destroys workshop, 7 boats at Frisian yacht company",
+          "text": "Euronext Amsterdam chief urges Netherlands to do more to stop companies from leaving",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Trains around The Hague to remain disturbed until Jan. 4 after substation fire",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -76,17 +77,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Eisenkot, 'linea dura contro i rivoltosi violenti'",
+          "text": "Global house prices falling - but Italy bucks EU trend over last 15 years",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Chemiefabriek Empyro zat drie jaar in de mottenballen en wordt nu de basis voor een bioraffinaderij",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         },
         {
-          "text": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+          "text": "Met inboedel en al vluchten inwoners van Paraguayaans rivierdorp voor hoogwater",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,17 +99,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Ryske ex-världsmästaren i tresteg död – blev 38 år",
+          "text": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Brand spred sig till villa – misstänkt mordbrand i Rättvik",
+          "text": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Fler unga blir sexuellt utpressade – ökning i norra Sverige: ”Stort mörkertal”",
+          "text": "Sarah Sjöströms drömjul: ”Vår längsta tur hittills”",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
