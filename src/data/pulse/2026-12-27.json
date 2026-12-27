@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "editionNumber": 130,
   "isDemo": false,
-  "leadSummary": "Kundengelder seien von dem Angriff nicht betroffen, erklärt das Unternehmen. Man arbeite nun daran, das gestohlene Firmengeld zurückzuholen.",
+  "leadSummary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Serbians vote in presidential election overshadowed by a deadly factory blast",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -21,6 +31,16 @@
       "countryIso2": "DE",
       "countryName": "Germany",
       "items": [
+        {
+          "text": "Immobilien: Miete, Bauzins und Kaufpreis – so entwickelt sich der Markt 2027",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "US-Militär: Neue Sorgen um Eskalation im Kuba-Konflikt – US-Luftwaffe verlegt Tankflugzeuge nach Florida",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
         {
           "text": "Krypto: Hacker erbeuten Firmengelder bei Kryptobörse Coinbase",
           "industrySlug": "technology",
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Weer geweld bij anti-Eisenkot-betoging in Tel Aviv, tientallen gewonden",
+          "text": "Netherlands records second-warmest Christmas at 11.9°C",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Amsterdam closes nearly three times as many restaurants this year over pest infestations",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Police discover more than 2,700 kilograms of illegal fireworks at Dutch cannabis farm",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Record number of Dutch youths seek help to quit vaping",
+          "text": "Major fire destroys workshop, 7 boats at Frisian yacht company",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
+          "text": "Eisenkot, 'linea dura contro i rivoltosi violenti'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "'Imminente attacco in Libano', l'Idf ordina l'evacuazione di un villaggio",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Ultimatum di Israele ad Hamas, manifestazioni a Tel Aviv",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -78,7 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Diesel på väg till Kuba beslagtagen",
+          "text": "Ryske ex-världsmästaren i tresteg död – blev 38 år",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Brand spred sig till villa – misstänkt mordbrand i Rättvik",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Fler unga blir sexuellt utpressade – ökning i norra Sverige: ”Stort mörkertal”",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
