@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "editionNumber": 131,
   "isDemo": false,
-  "leadSummary": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington...",
+  "leadSummary": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "US lawmakers warn against military action in Cuba as fears of attack grow",
+          "text": "🔴 Trump announces US military launched 'precision' strike against Cuba",
           "industrySlug": "technology",
           "industryName": "Technology"
+        },
+        {
+          "text": "Arsenal held to another draw as Premier League lead continues to shrink",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Ousted Bangladesh PM Hasina 'turned back from border crossing' ahead of planned return",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Wirtschaftsrisiko: Die Folgen des Klimawandels kosten Deutschland in diesem Jahr 20 Milliarden Euro",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "USA: US-Militär hat Kuba angegriffen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Morning Briefing: „Ein kleines Wunder“ für die deutsche Wirtschaft",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Dutch people used more mobile data than ever in last quarter, but made fewer phone calls",
+          "text": "Court suspends decision to revoke channel ON!'s broadcasting licence after Hitler praize",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "More Dutch residents volunteer to help refugees integrate through friendship",
+          "text": "Man dies after being struck by train at Amsterdam Amstel station",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "272 churches join effort to provide temporary housing to refugees with residency permits",
+          "text": "Majority of Dutch citizens support nationwide fireworks ban that took effect Aug. 1",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,9 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "TKH verkoopt glasvezeltak aan Italiaanse Prysmian",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
+        },
+        {
+          "text": "Trump, lanciato attacco di precisione contro Cuba",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -68,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Datacenter kan driva upp elpriserna – pappersfacket i Rottneros oroat",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Här tränar polisstudenter i Umeå med VR – skjuter elchockvapen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Industriarbetaren Jacob, 32, från Gullringen, gick i pension före sin mamma",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
