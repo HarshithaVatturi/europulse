@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "🔴 Trump announces US military launched 'precision' strike against Cuba",
+          "text": "French-made paracetamol to hit pharmacies in July 2027",
+          "industrySlug": "healthcare",
+          "industryName": "Healthcare"
+        },
+        {
+          "text": "Iranians caught between war and repression, one year on from mass protests",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Arsenal held to another draw as Premier League lead continues to shrink",
+          "text": "Macron condemns US military strike on Cuba as a violation of international law",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Ousted Bangladesh PM Hasina 'turned back from border crossing' ahead of planned return",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -32,19 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Wirtschaftsrisiko: Die Folgen des Klimawandels kosten Deutschland in diesem Jahr 20 Milliarden Euro",
+          "text": "Germany's Lübeck confectioners make marzipan pigs for New Year's Eve luck",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "DW",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "USA: US-Militär hat Kuba angegriffen",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Morning Briefing: „Ein kleines Wunder“ für die deutsche Wirtschaft",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
+          "industrySlug": "semiconductors",
+          "industryName": "Semiconductors"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Court suspends decision to revoke channel ON!'s broadcasting licence after Hitler praize",
+          "text": "Guest passport details stolen in cyberattack Utrecht-based Bastion Hotels chain",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Pearle and GrandOptical remove Meta glasses after Dutch court ban",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Man dies after being struck by train at Amsterdam Amstel station",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Majority of Dutch citizens support nationwide fireworks ban that took effect Aug. 1",
+          "text": "Netherlands likely to record fewer than 100 murders this year",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -81,12 +81,13 @@
           "industryName": "Technology"
         },
         {
-          "text": "TKH verkoopt glasvezeltak aan Italiaanse Prysmian",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
+          "text": "Jesolo, discoteche aperte contro le feste abusive di Capodanno",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "abb"
         },
         {
-          "text": "Trump, lanciato attacco di precisione contro Cuba",
+          "text": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,17 +99,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Datacenter kan driva upp elpriserna – pappersfacket i Rottneros oroat",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Här tränar polisstudenter i Umeå med VR – skjuter elchockvapen",
+          "text": "Swedes in Cuba urged to be cautious after US attack",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Industriarbetaren Jacob, 32, från Gullringen, gick i pension före sin mamma",
+          "text": "Swedish government calls for de-escalation after US attack on Cuba",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "AI, politics and self-improvement shape Sweden’s new words of 2026",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
