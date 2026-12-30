@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "editionNumber": 133,
   "isDemo": false,
-  "leadSummary": "Brussels wants to make chocolate more sustainable, but protecting forests is only one piece of the puzzle",
+  "leadSummary": "Cuba’s ambassador to the UAE Ana Silvia Rodríguez Abascal told Euronews that the US case for striking Havana echoes the claims made before the 2003 Iraq invasion, adding that Cuba’s commitment to...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Opponents of Congo President released from 20 year prison sentence",
+          "text": "Turkey removes Russian S-400s in major step towards ending US dispute",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+          "text": "Tanker hit at Saudi Arabian port",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
-          "industrySlug": "finance-banking",
-          "industryName": "Finance & Banking"
+          "text": "Widespread power cuts as Russia strikes ahead of truce",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
+          "text": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "Tankstellen rechnen mit Preissprung nach Silvester",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Christian Titz replaces award-winning Dick Schreuder as NEC Nijmegen coach",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Koalition: Diese fünf Probleme nimmt Kanzler Merz mit ins neue Jahr",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "17-year-old avoids return to juvenile prison after \"sadistic\" family home invasion",
+          "text": "Dutch bakeries and supermarkets expect higher oliebol sales as new flavors emerge",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Driver fell ill behind wheel before Rotterdam bus plunged four meters",
+          "text": "Researchers warn of inconsistent and potentially dangerous Tesla software on Dutch roads",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Study: Horse therapy reduces PTSD symptoms in nearly half of 72 veterans",
+          "text": "Court: Zwolle cop drove \"recklessly\", causing Apeldoorn crash that severely injured one",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -76,17 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+          "text": "« You Can See Everything » : comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ? Comprendre en trois minutes",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+          "text": "Bando quantum, 20 milioni alle imprese: domande dal 4 gennaio",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Sheinbaum non andrà all'insediamento di Lula, ma lo inviterà in Messico",
+          "text": "«Così Fantic tornerà a correre»",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -98,9 +98,20 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Här får hundar fira nyår utan fyrverkerier – inne på flygplatsen",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "17 döms efter bedrägerihärvan – använde falska polislegitimationer",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "IT-säkerhetsspecialisten om dataläckan: ”Reagerade väldigt snabbt”",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     }
