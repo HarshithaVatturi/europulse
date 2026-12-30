@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "editionNumber": 133,
   "isDemo": false,
-  "leadSummary": "Cuba’s ambassador to the UAE Ana Silvia Rodríguez Abascal told Euronews that the US case for striking Havana echoes the claims made before the 2003 Iraq invasion, adding that Cuba’s commitment to...",
+  "leadSummary": "Several districts of the Brazilian city are facing power cuts lasting for hours - including Leme and Copacabana - as traders report heavy losses just as the city fills up for New Year.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Turkey removes Russian S-400s in major step towards ending US dispute",
+          "text": "Paris blames AI for surge in cyberattacks after parliament hit",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Tanker hit at Saudi Arabian port",
+          "text": "More than 20 years later, the Lyon–Turin rail link is still being dug – and doing more damage than good",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Widespread power cuts as Russia strikes ahead of truce",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "German police charge man with murder after fire triggers apartment collapse",
+          "industrySlug": "construction",
+          "industryName": "Construction"
         }
       ]
     },
@@ -32,17 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+          "text": "DW",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Wirtschaftsweiser Truger erwartet höhere Steuern",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "German police charge man with murder after fire triggers apartment collapse",
+          "industrySlug": "construction",
+          "industryName": "Construction"
         },
         {
-          "text": "Tankstellen rechnen mit Preissprung nach Silvester",
+          "text": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -54,17 +54,18 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Dutch bakeries and supermarkets expect higher oliebol sales as new flavors emerge",
+          "text": "Police find possible stabbing weapon, arrest two more teens in fatal Rotterdam attack",
+          "industrySlug": "technology",
+          "industryName": "Technology",
+          "companySlug": "abb"
+        },
+        {
+          "text": "Rotterdam's Euromast may have solved whistling noise behind 2,640 complaints",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Researchers warn of inconsistent and potentially dangerous Tesla software on Dutch roads",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Court: Zwolle cop drove \"recklessly\", causing Apeldoorn crash that severely injured one",
+          "text": "National cybersecurity center sees increase in cyber threat affecting financial sector",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -76,19 +77,19 @@
       "countryName": "Italy",
       "items": [
         {
+          "text": "More than 20 years later, the Lyon–Turin rail link is still being dug – and doing more damage than good",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
           "text": "« You Can See Everything » : comment Elizabeth Holmes a monté l’une des plus grandes escroqueries de la Silicon Valley ? Comprendre en trois minutes",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Bando quantum, 20 milioni alle imprese: domande dal 4 gennaio",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "«Così Fantic tornerà a correre»",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "In arrivo un esercito di nuovi Frecciarossa, design e hi tech",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -98,20 +99,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Här får hundar fira nyår utan fyrverkerier – inne på flygplatsen",
+          "text": "Uppgifter: Så vill USA förändra Kuba",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "17 döms efter bedrägerihärvan – använde falska polislegitimationer",
+          "text": "Färre köper fyrverkerier till nyår – försäljaren Wiliam ville expandera: ”Ser mörkt ut”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "IT-säkerhetsspecialisten om dataläckan: ”Reagerade väldigt snabbt”",
+          "text": "Marcus, 15, tog tomtejobb på julafton – känner sig lurad efter utebliven betalning",
           "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "industryName": "Technology"
         }
       ]
     }
