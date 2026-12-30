@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "editionNumber": 133,
   "isDemo": false,
-  "leadSummary": "European industrial momentum pivots on sovereign technological sovereignty, cross-border energy grids, and talent recruitment.",
+  "leadSummary": "Brussels wants to make chocolate more sustainable, but protecting forests is only one piece of the puzzle",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Opponents of Congo President released from 20 year prison sentence",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Décès de Paul Jorion, anthropologue et économiste belge qui avait anticipé la crise des subprimes",
+          "industrySlug": "finance-banking",
+          "industryName": "Finance & Banking"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Tankstellen rechnen mit Preissprung nach Silvester",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Christian Titz replaces award-winning Dick Schreuder as NEC Nijmegen coach",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Koalition: Diese fünf Probleme nimmt Kanzler Merz mit ins neue Jahr",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,9 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "17-year-old avoids return to juvenile prison after \"sadistic\" family home invasion",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Driver fell ill behind wheel before Rotterdam bus plunged four meters",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Study: Horse therapy reduces PTSD symptoms in nearly half of 72 veterans",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -46,9 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lula telefona a Díaz-Canel ed esprime solidarietà a Cuba dopo l'attacco Usa",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Sheinbaum non andrà all'insediamento di Lula, ma lo inviterà in Messico",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
