@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "editionNumber": 134,
   "isDemo": false,
-  "leadSummary": "Prices charged by Dutch manufacturers dropped marginally in November, marking their first decline since June, according to Statistics Netherlands.",
+  "leadSummary": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "EU ends year with fresh animal disease outbreaks",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,14 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Krankenversicherung: Warum die GKV trotz sinkender Beiträge 2027 teurer wird",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,19 +49,20 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Dutch industrial producer prices fall for first time since June as oil prices ease",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Long Covid disability benefit approvals vary widely across Dutch cities",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
-          "text": "More than 7 in 10 people in the Netherlands were told their personal data was stolen",
+          "text": "Video: Riot police deployed in Amsterdam-Noord after fireworks thrown, fires set",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Five arrested after shooting leaves innocent motorist wounded in Amsterdam-Zuid",
+          "text": "Video: One dead after stabbing in Vollenhove, two suspects arrested",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "abb"
         }
       ]
     },
@@ -56,9 +72,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Riprendono i voli charter da Miami a Cuba",
+          "text": "Risalita oltreconfine per i Distretti",
           "industrySlug": "technology",
           "industryName": "Technology"
+        },
+        {
+          "text": "Rimadesio, conti in tenuta e nuovo Campus in arrivo",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         }
       ]
     },
@@ -68,9 +94,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Svensken NHL-målvakten Anton Forsbergs blunder: ”Vilket misstag”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Försäljning av fyrverkerier kopplas till gängkriminalitet",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Dj-torn höjdpunkt i Västerås storslagna nyårsfirande: ”Bygger showen kring det”",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
