@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "editionNumber": 134,
   "isDemo": false,
-  "leadSummary": "Some 250 rescuers, including police, ambulance and disaster teams, were dispatched to help, with 20 people pronounced dead at the scene and three more dying in hospital.",
+  "leadSummary": "Auckland’s Sky Tower lit up in changing colours and fireworks as New Zealand became one of the first countries to ring in 2027 in style.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -15,12 +15,12 @@
           "industryName": "Technology"
         },
         {
-          "text": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
+          "text": "[What might 2027 bring?] Trump plus Le Pen would risk Putin turning back the clock to 1989",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Live: Ceasefire in effect between Ukraine and Russia as US monitors",
+          "text": "Madagascar: Children with autism left without adequate support",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -32,12 +32,17 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Krankenversicherung: Warum die GKV trotz sinkender Beiträge 2027 teurer wird",
+          "text": "Germany to set off fireworks despite growing opposition",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Zölle: Trump verhängt Zölle auf Kupfer – Preise schnellen hoch",
+          "text": "DW",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Künstliche Intelligenz: Wie uns KI das Denken abtrainiert – und wir uns dagegen stemmen können",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -49,20 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Long Covid disability benefit approvals vary widely across Dutch cities",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
-        },
-        {
-          "text": "Video: Riot police deployed in Amsterdam-Noord after fireworks thrown, fires set",
+          "text": "Germany to set off fireworks despite growing opposition",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Video: One dead after stabbing in Vollenhove, two suspects arrested",
+          "text": "Job applicants' personal details exposed in hack affecting more Dutch organizations",
           "industrySlug": "technology",
-          "industryName": "Technology",
-          "companySlug": "abb"
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lelystad issues emergency order after serious threat to youth center",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -72,19 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
+          "text": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Spea, ricavi record e investimenti boom",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
           "text": "Risalita oltreconfine per i Distretti",
           "industrySlug": "technology",
           "industryName": "Technology"
-        },
-        {
-          "text": "Rimadesio, conti in tenuta e nuovo Campus in arrivo",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Turchia, almeno 23 morti e 25 feriti in un incidente d'autobus",
-          "industrySlug": "automotive",
-          "industryName": "Automotive"
         }
       ]
     },
@@ -94,17 +98,17 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Svensken NHL-målvakten Anton Forsbergs blunder: ”Vilket misstag”",
+          "text": "Frida Westman nära pallen i Garmisch-Partenkirchen",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Försäljning av fyrverkerier kopplas till gängkriminalitet",
+          "text": "Dagen efter storbranden i Löddeköpinge: ”Det var en jäkla smäll”",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Dj-torn höjdpunkt i Västerås storslagna nyårsfirande: ”Bygger showen kring det”",
+          "text": "Nytt forskningsprojekt: Kan AI hjälpa dig med nyårslöftet?",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
