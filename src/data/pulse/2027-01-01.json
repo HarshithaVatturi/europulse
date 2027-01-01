@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "editionNumber": 135,
   "isDemo": false,
-  "leadSummary": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la...",
+  "leadSummary": "Russia and Ukraine exchange 700 prisoners under a US-brokered deal as a New Year ceasefire begins, with emotional scenes as freed soldiers return home.",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "The French café filling a public health gap for new parents",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "NOS to broadcast Vienna New Year's concert despite 4-country ban over Russian conductor",
+          "text": "Riot police attacked, medics blocked from reaching the sick at Amsterdam New Year's rave",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Amsterdam residents get special bags to collect used oliebollen frying oil",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Two players win €15 million each in Dutch New Year's lottery",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         },
         {
-          "text": "Beekse Bergen places memorial bench for zookeeper killed in panther attack",
+          "text": "ShinyHunters claims recruitment platform hack affecting thousands of Dutch applicants",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -56,7 +76,17 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
+          "text": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Dall’aerospazio al biomedicale, il Giappone cerca tecnologie made in Italy",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Media, 7 membri di una famiglia tra le 14 vittime dei raid israeliani a Gaza",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -68,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Johanna Hagström i tårar – ramlade i sprintkvalet",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Nyårsnatten i Östergötland – mordförsök, misshandel och fylleri",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Kraftig brand i radhuslänga i Trollhättan",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
