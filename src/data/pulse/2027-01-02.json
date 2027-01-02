@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "editionNumber": 136,
   "isDemo": false,
-  "leadSummary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President...",
+  "leadSummary": "The Iran war is rapidly spreading across the region after US and Israel launched new major combat operations across Iran, targeting its leadership, with the fate of Ayatollah Mojtaba Khamenei under...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,19 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+          "text": "Iran: US and Israel escalate war with major new strikes",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "US and Israel launch strikes on Iran",
+          "text": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -32,19 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Naher Osten: Israel und die USA greifen den Iran massiv an – Angriff galt offenbar Irans oberstem Führer",
+          "text": "DW",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Fertige Wände statt Stein auf Stein: Ist das die Lösung für den Wohnungsmangel in den Grossstädten?",
-          "industrySlug": "robotics",
-          "industryName": "Robotics & Automation"
+          "text": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         },
         {
-          "text": "Unsichtbar unter Wasser, streng abgeschirmt an Land: Ein Besuch in Deutschlands geheimer U-Boot-Werft",
-          "industrySlug": "technology",
-          "industryName": "Technology"
+          "text": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+          "industrySlug": "automotive",
+          "industryName": "Automotive"
         }
       ]
     },
@@ -54,17 +54,17 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Fireworks still worsened air quality this New Year's despite improvements",
+          "text": "Explosion hits Amsterdam-West barbershop, nearby homes, leaves street covered in glass",
+          "industrySlug": "energy",
+          "industryName": "Energy"
+        },
+        {
+          "text": "Video: First snow of the year leaves parts of the Netherlands white",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Person found dead at holiday home on Ameland; Suspect arrested",
-          "industrySlug": "technology",
-          "industryName": "Technology"
-        },
-        {
-          "text": "Burn centers faced pressure on New Year's as more hospitals sought medical advice",
+          "text": "Justice Minister says fireworks ban marks shift toward safer New Year celebrations",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
@@ -76,17 +76,18 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "«Caro vita e incertezza frenano l’arredo. Ma tiene il mercato dei grandi progetti»",
+          "text": "Saldi al via, affari fino a 6 miliardi",
           "industrySlug": "technology",
           "industryName": "Technology"
         },
         {
-          "text": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
+          "text": "Assolombarda, Ferraris nuovo direttore generale",
           "industrySlug": "technology",
-          "industryName": "Technology"
+          "industryName": "Technology",
+          "companySlug": "ferrari"
         },
         {
-          "text": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+          "text": "Costa Edutainment, sul tavolo 50 milioni per acquisire parchi divertimenti",
           "industrySlug": "technology",
           "industryName": "Technology"
         }
