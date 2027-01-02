@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "editionNumber": 136,
   "isDemo": false,
-  "leadSummary": "European industrial momentum pivots on sovereign technological sovereignty, cross-border energy grids, and talent recruitment.",
+  "leadSummary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President...",
   "countryBriefs": [
     {
       "countrySlug": "france",
@@ -10,9 +10,19 @@
       "countryName": "France",
       "items": [
         {
-          "text": "France industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "US and Israel launch strikes on Iran",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
         }
       ]
     },
@@ -22,9 +32,19 @@
       "countryName": "Germany",
       "items": [
         {
-          "text": "Germany industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Naher Osten: Israel und die USA greifen den Iran massiv an – Angriff galt offenbar Irans oberstem Führer",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Fertige Wände statt Stein auf Stein: Ist das die Lösung für den Wohnungsmangel in den Grossstädten?",
+          "industrySlug": "robotics",
+          "industryName": "Robotics & Automation"
+        },
+        {
+          "text": "Unsichtbar unter Wasser, streng abgeschirmt an Land: Ein Besuch in Deutschlands geheimer U-Boot-Werft",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -34,9 +54,19 @@
       "countryName": "Netherlands",
       "items": [
         {
-          "text": "Netherlands industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Fireworks still worsened air quality this New Year's despite improvements",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Person found dead at holiday home on Ameland; Suspect arrested",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Burn centers faced pressure on New Year's as more hospitals sought medical advice",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -46,9 +76,19 @@
       "countryName": "Italy",
       "items": [
         {
-          "text": "Italy industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "«Caro vita e incertezza frenano l’arredo. Ma tiene il mercato dei grandi progetti»",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Teheran, 'l'Iran è unito, ci difenderemo fino all'ultimo respiro'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Axios, 'per Israele Khamenei è stato ucciso, ma non è ancora confermato'",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     },
@@ -58,9 +98,19 @@
       "countryName": "Sweden",
       "items": [
         {
-          "text": "Sweden industrial clusters sustain steady capital deployment across core manufacturing operations.",
-          "industrySlug": "manufacturing",
-          "industryName": "Manufacturing"
+          "text": "Tjänade 700 kronor för lite i lön – nu utvisas hon från Sverige",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Lista – här är de vanligaste brandorsakerna under vintern",
+          "industrySlug": "technology",
+          "industryName": "Technology"
+        },
+        {
+          "text": "Nya rekommendationen – en brandvarnare i varje sovrum",
+          "industrySlug": "technology",
+          "industryName": "Technology"
         }
       ]
     }
